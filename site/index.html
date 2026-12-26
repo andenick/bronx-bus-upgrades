@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Some Bronx Buses Started Flying — and Others Still Crawl</title>
+  <meta name="description" content="An interactive civic data guide analyzing 41.3 million bus GPS pings across 13 New York City bus corridors, bus cameras, and smart traffic lights to show which street designs actually speed up Bronx buses.">
+  <meta name="theme-color" content="#FAF7F2">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Bronx Bus Upgrades home">
+        <span class="brand-mark" aria-hidden="true">BX</span>
+        <span class="brand-text">Bronx Bus Upgrades</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary sections">
+        <a href="#find-my-bus">Find My Bus</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#bronx-map">Bronx Map</a>
+        <a href="#all-corridors">All Corridors</a>
+        <a href="#cameras-lights">Cameras &amp; Lights</a>
+        <a href="#methods">Methods</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-copy">
+          <p class="dateline">Public Transit Investigation &middot; 41.3 Million Bus GPS Pings &middot; Dec. 25, 2026</p>
+          <h1>Why some Bronx buses started flying&mdash;and others still crawl slower than walking</h1>
+          <p class="hero-lead">
+            For most Bronx riders, subways run north&ndash;south into Manhattan while east&ndash;west buses connect neighborhoods to jobs, schools, and hospitals. We measured <strong>13 upgraded corridors</strong> (12 in the Bronx plus Brooklyn&rsquo;s Flatbush Ave benchmark), <strong>1.34 million bus-camera tickets</strong>, and <strong>27 smart-light corridors</strong>. The pattern is stark: buses only speed up when cars physically give up the lane.
+          </p>
+        </div>
+
+        <div class="proof-strip" id="hero-proof-strip" role="region" aria-label="Headline findings">
+          <article class="proof-card tone-good">
+            <span class="proof-value">+35.0%</span>
+            <span class="proof-label">Brooklyn B41 benchmark</span>
+            <span class="proof-detail">Flatbush Ave center lanes (n&nbsp;=&nbsp;1)</span>
+          </article>
+          <article class="proof-card tone-good">
+            <span class="proof-value">+18.0%</span>
+            <span class="proof-label">Bronx busways &amp; center</span>
+            <span class="proof-detail">Median gain across 3 corridors</span>
+          </article>
+          <article class="proof-card tone-mid">
+            <span class="proof-value">+9.8%</span>
+            <span class="proof-label">Bronx offset lanes</span>
+            <span class="proof-detail">Median of 4 (mature 3: +10.0%)</span>
+          </article>
+          <article class="proof-card tone-bad">
+            <span class="proof-value">&minus;0.1%</span>
+            <span class="proof-label">Curb paint &amp; patches</span>
+            <span class="proof-detail">Median of 5; cameras alone: &minus;2.1%</span>
+          </article>
+        </div>
+
+        <div class="hero-panels">
+          <!-- Speed vs Walking Bar Strip -->
+          <div class="hero-panel" aria-labelledby="walk-chart-title">
+            <div class="panel-head">
+              <div>
+                <h2 class="panel-title" id="walk-chart-title">Bus speed vs. a brisk walk (3.8&nbsp;mph)</h2>
+                <p class="panel-sub">Click any bar to jump to that corridor&rsquo;s before-and-after story and posters.</p>
+              </div>
+              <div class="segmented" role="tablist" aria-label="Speed bar view">
+                <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-walk-mode="compare">Before &amp; After</button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-walk-mode="post">After Only</button>
+                <button type="button" class="seg-btn" role="tab" aria-selected="false" data-walk-mode="pre">Before Only</button>
+              </div>
+            </div>
+            <div class="walk-bars" id="walk-bars"></div>
+            <div class="walk-legend" aria-hidden="true">
+              <span><i class="swatch swatch-good"></i>Busway / center lane</span>
+              <span><i class="swatch swatch-mid"></i>Offset lane</span>
+              <span><i class="swatch swatch-bad"></i>Curb paint / mixed</span>
+              <span><i class="swatch swatch-walk"></i>Brisk walk (3.8 mph)</span>
+            </div>
+          </div>
+
+          <!-- 6-Tier Street Design Gradient -->
+          <div class="hero-panel" aria-labelledby="gradient-title">
+            <div class="panel-head">
+              <div>
+                <h2 class="panel-title" id="gradient-title">The street-design ladder</h2>
+                <p class="panel-sub">Median speed change by how much real road space buses received.</p>
+              </div>
+            </div>
+            <div class="gradient-list" id="gradient-list"></div>
+            <p class="panel-footnote">
+              Camera-only (ACE) and smart-light-only (TSP) groups report year-over-year median speed change on routes without physical street redesigns; both slightly trailed the Bronx baseline.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FIND MY BUS ==================== -->
+    <section class="section section-alt" id="find-my-bus">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Interactive Route Lookup</p>
+          <h2>Find my Bronx bus</h2>
+          <p class="section-sub">
+            Pick a featured route below or search all <strong>52 routes</strong> (51 Bronx lines plus the Brooklyn B41 benchmark) to see speeds, time saved, stuck odds, and full-resolution street &amp; trip posters.
+          </p>
+        </div>
+
+        <div class="lookup-bar">
+          <div class="lookup-controls">
+            <div class="search-wrap">
+              <label class="sr-only" for="route-search">Filter bus routes</label>
+              <input id="route-search" type="search" placeholder="Search route (e.g. BX12, BX6+, BX36, B41)&hellip;" autocomplete="off">
+            </div>
+            <div class="select-wrap">
+              <label class="sr-only" for="route-select">Choose any of the 52 routes</label>
+              <select id="route-select"></select>
+            </div>
+          </div>
+          <div class="route-pills" id="featured-route-pills" role="group" aria-label="Featured bus routes"></div>
+          <div class="search-matches" id="search-matches" hidden></div>
+        </div>
+
+        <div id="commuter-result" class="commuter-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 60-SECOND GUIDE ==================== -->
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">New to New York?</p>
+          <h2>The 60-second guide to Bronx streets</h2>
+          <p class="section-sub" id="bronx-context-text">
+            Most Bronx households rely on transit&mdash;and because subways mostly run north&ndash;south into Manhattan, east&ndash;west buses are the borough&rsquo;s lifeline to jobs, schools, hospitals, and subway transfers.
+          </p>
+        </div>
+
+        <div class="glossary-grid" id="glossary-grid"></div>
+
+        <div class="explainer-stack">
+          <figure class="explainer-figure" data-explainer="posters/explainer_4_street_designs.png">
+            <button type="button" class="poster-zoom-btn" data-zoom-src="posters/explainer_4_street_designs.png" data-zoom-title="Four Street Designs Explained" data-zoom-caption="How busways, center/median lanes, offset lanes, and curbside paint share the road differently." aria-label="Zoom into Four Street Designs explainer illustration">
+              <img src="posters/explainer_4_street_designs.png" alt="Illustrated comparison of the four NYC bus street designs: busways, center/median lanes, offset floating lanes, and curbside painted lanes showing where buses, parked cars, and delivery trucks go." loading="lazy" decoding="async" class="explainer-img">
+              <span class="zoom-hint" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <div class="missing-poster-note" aria-hidden="true">
+              <strong>Print illustration pending:</strong> <code>posters/explainer_4_street_designs.png</code> will appear here automatically once copied into the bundle.
+            </div>
+            <figcaption>
+              <strong>Four ways to stripe a street.</strong> The difference between a +18% gain and &minus;0.1% isn&rsquo;t paint color&mdash;it&rsquo;s whether delivery trucks and double-parked cars physically sit inside the bus&rsquo;s path.
+            </figcaption>
+          </figure>
+
+          <figure class="explainer-figure" data-explainer="posters/explainer_how_to_read.png">
+            <button type="button" class="poster-zoom-btn" data-zoom-src="posters/explainer_how_to_read.png" data-zoom-title="How to Read Every Corridor Poster" data-zoom-caption="Visual guide to Poster 1 (3D street &amp; building view) and Poster 2 (2,000 real bus trips overlaid)." aria-label="Zoom into How to Read the Posters explainer illustration">
+              <img src="posters/explainer_how_to_read.png" alt="Annotated guide explaining how to read Poster 1 (the 3D isometric street view with actual NYC buildings) and Poster 2 (time-distance trajectory lines showing 2,000 real bus trips before and after an upgrade)." loading="lazy" decoding="async" class="explainer-img">
+              <span class="zoom-hint" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <div class="missing-poster-note" aria-hidden="true">
+              <strong>Print illustration pending:</strong> <code>posters/explainer_how_to_read.png</code> will appear here automatically once copied into the bundle.
+            </div>
+            <figcaption>
+              <strong>How to read our corridor posters.</strong> Poster&nbsp;1 maps actual NYC 3D buildings and street geometry. Poster&nbsp;2 draws real bus trips as stacked lines&mdash;steep lines fly through fast, flat lines get trapped in traffic.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE MAP ==================== -->
+    <section class="section section-alt" id="bronx-map">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow">Geographic View</p>
+            <h2>Every corridor on the map</h2>
+            <p class="section-sub">
+              Explore all 12 Bronx corridors, 4 crawling bottlenecks awaiting redesign, and the Brooklyn B41 Flatbush Ave benchmark inset. Click any line to inspect it immediately.
+            </p>
+          </div>
+          <div class="segmented map-mode-toggle" role="tablist" aria-label="Map display mode">
+            <button type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-map-mode="interactive">Interactive Map</button>
+            <button type="button" class="seg-btn" role="tab" aria-selected="false" data-map-mode="print">Annotated Print Map</button>
+          </div>
+        </div>
+
+        <div id="interactive-map-view" class="map-layout">
+          <div class="map-card">
+            <div class="map-filters" id="map-layer-filters" role="group" aria-label="Filter map corridors">
+              <button type="button" class="chip is-active" data-map-filter="all">All Corridors</button>
+              <button type="button" class="chip" data-map-filter="dedicated">Busways &amp; Center</button>
+              <button type="button" class="chip" data-map-filter="offset">Offset Lanes</button>
+              <button type="button" class="chip" data-map-filter="curb">Curb &amp; Mixed</button>
+              <button type="button" class="chip" data-map-filter="upcoming">Upcoming Bottlenecks</button>
+            </div>
+            <div class="svg-map-stage">
+              <svg id="corridor-svg-map" viewBox="0 0 820 560" role="img" aria-label="Interactive map of Bronx bus upgrade corridors, upcoming bottlenecks, and Flatbush Avenue benchmark in Brooklyn"></svg>
+              <div id="map-tooltip" class="map-tooltip" role="tooltip" hidden></div>
+            </div>
+            <div class="map-legend" aria-label="Map legend">
+              <span><i class="swatch swatch-good"></i>Busway / center lane</span>
+              <span><i class="swatch swatch-mid"></i>Offset lane</span>
+              <span><i class="swatch swatch-bad"></i>Curb paint / mixed</span>
+              <span><i class="swatch swatch-upcoming"></i>Crawling / upcoming redesign</span>
+              <span><i class="swatch swatch-bg"></i>Other bus routes</span>
+            </div>
+          </div>
+
+          <aside class="map-inspector" id="map-inspector" aria-live="polite" aria-label="Selected map corridor summary">
+            <!-- Populated dynamically by app.js -->
+          </aside>
+        </div>
+
+        <div id="print-map-view" class="print-map-wrap" hidden>
+          <figure class="explainer-figure" data-explainer="posters/explainer_bronx_map.png">
+            <button type="button" class="poster-zoom-btn" data-zoom-src="posters/explainer_bronx_map.png" data-zoom-title="Annotated Bronx Bus Corridor Map" data-zoom-caption="Print-ready geographic overview of all analyzed Bronx corridors and upcoming bottlenecks." aria-label="Zoom into Annotated Bronx Corridor Map">
+              <img src="posters/explainer_bronx_map.png" alt="Annotated print map of the Bronx showing all 12 studied bus corridors color-coded by street design plus key neighborhood landmarks and upcoming redesigns." loading="lazy" decoding="async" class="explainer-img">
+              <span class="zoom-hint" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <div class="missing-poster-note" aria-hidden="true">
+              <strong>Print map pending:</strong> <code>posters/explainer_bronx_map.png</code> will appear here automatically once copied into the bundle. Switch back to Interactive Map to explore every corridor live.
+            </div>
+            <figcaption>
+              <strong>Print-edition Bronx map.</strong> Designed for sharing, community boards, and neighborhood printouts.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ALL 13 CORRIDORS GALLERY ==================== -->
+    <section class="section" id="all-corridors">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Full Evidence Archive</p>
+          <h2>All 13 corridors &amp; all 26 posters</h2>
+          <p class="section-sub">
+            Every corridor comes with two high-resolution <code>2400&times;3000</code> posters: its 3D street geometry and thousands of real GPS bus trajectories. Click any thumbnail to zoom.
+          </p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <div class="chip-row" id="gallery-filters" role="group" aria-label="Filter corridors by street design">
+            <button type="button" class="chip is-active" data-filter="all">All 13</button>
+            <button type="button" class="chip" data-filter="dedicated">Busways &amp; Center Lanes</button>
+            <button type="button" class="chip" data-filter="offset">Offset Lanes</button>
+            <button type="button" class="chip" data-filter="curb">Curb Paint &amp; Mixed</button>
+          </div>
+          <div class="sort-wrap">
+            <label for="gallery-sort">Sort by</label>
+            <select id="gallery-sort">
+              <option value="pct">Speed gain (%)</option>
+              <option value="minutes">Minutes saved</option>
+              <option value="stuck">Stuck-rate drop</option>
+              <option value="date">Newest launch</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== CAMERAS, LIGHTS & UPCOMING ==================== -->
+    <section class="section section-alt" id="cameras-lights">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What Didn&rsquo;t Move the Needle &mdash; and What&rsquo;s Next</p>
+          <h2>Cameras, smart lights &amp; the four streets still crawling</h2>
+          <p class="section-sub">
+            Enforcement cameras and signal timing are popular because they don&rsquo;t require removing car lanes. But across two dozen launches in the Bronx, neither produced measurable speed gains on its own.
+          </p>
+        </div>
+
+        <div class="two-col-evidence">
+          <article class="evidence-card" id="ace-summary-card"></article>
+          <article class="evidence-card" id="tsp-summary-card"></article>
+        </div>
+
+        <div class="upcoming-header">
+          <h3>Four Bronx corridors still crawling near walking speed</h3>
+          <p>
+            These stretches carry tens of thousands of daily weekday taps and still drop to <strong>4.1&ndash;4.7&nbsp;mph</strong>&mdash;barely ahead of a brisk 3.8&nbsp;mph walk.
+          </p>
+        </div>
+        <div class="upcoming-grid" id="upcoming-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TECHNICAL APPENDIX ==================== -->
+    <section class="section" id="methods">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Methodology &amp; Raw Records</p>
+          <h2>Sources, caveats &amp; open data tables</h2>
+          <p class="section-sub">
+            Every claim above is reproducible from public NYC and MTA feeds. Expand the appendix below to inspect measurement rules and search or sort the full corridor, camera, and signal tables.
+          </p>
+        </div>
+
+        <details class="appendix-details" id="tech-appendix">
+          <summary>
+            <span>For Data Nerds, Journalists &amp; Planners &mdash; open full methodology &amp; tables</span>
+            <span class="summary-meta">41.3M pings &middot; 13 corridors &middot; 24 ACE events &middot; 34 TSP events</span>
+          </summary>
+
+          <div class="appendix-body">
+            <div class="methods-grid">
+              <div class="method-box">
+                <h3>Data sources</h3>
+                <ul id="methods-sources-list"></ul>
+              </div>
+              <div class="method-box">
+                <h3>Key measurement rules &amp; caveats</h3>
+                <ul>
+                  <li><strong>Seasonally matched windows:</strong> Whenever possible, each corridor is compared against the same calendar season one year earlier (or the closest pre-COVID fall baseline for 2020&ndash;2021 builds) to separate street design from summer/winter traffic swings.</li>
+                  <li><strong>Stuck threshold:</strong> Each corridor defines a &ldquo;stuck&rdquo; ride using a fixed travel-time cutoff tailored to its length (e.g., &gt;10&nbsp;min on 0.85-mi Flatbush Ave, &gt;15&nbsp;min on 1.6-mi Fordham Rd). Both exact percentages and plain-English ratios (&ldquo;1 in 4 buses&rdquo;) are shown.</li>
+                  <li><strong>Honest outliers:</strong> <strong>East 161st St</strong> combines a physically separated eastbound lane (+45.7%) with an untreated westbound lane (&minus;0.3%). <strong>Fordham Rd</strong> (launched Dec.&nbsp;11, 2026) reflects only 8 non-holiday weekdays, and its Dec.&nbsp;22, 2025 baseline had one 2h16m upstream feed outage.</li>
+                  <li><strong>Brooklyn calibration:</strong> Flatbush Ave (B41) is included specifically to cross-check our GPS travel-time engine against <em>Vital City</em>&rsquo;s Dec.&nbsp;23, 2026 study (+38% speed, 25%&rarr;2% over 10&nbsp;min). Our independent clock measures +35.0% and 36%&rarr;4% inside the plotted window.</li>
+                  <li><strong>ACE &amp; TSP excess change:</strong> Standalone camera and signal impacts compare each route&rsquo;s year-over-year speed shift against the concurrent Bronx-wide bus trend (reported as percentage points, <code>pp</code>). &ldquo;Clean-only&rdquo; flags exclude launches overlapping another bus redesign or program.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="table-section">
+              <div class="table-toolbar">
+                <h3>All 13 corridors</h3>
+                <input type="search" id="corridor-table-search" class="table-search" placeholder="Filter corridors or routes&hellip;">
+              </div>
+              <div class="table-scroll">
+                <table class="data-table" id="corridor-table">
+                  <thead>
+                    <tr>
+                      <th data-sort-col="title">Corridor</th>
+                      <th data-sort-col="design_short">Design</th>
+                      <th data-sort-col="launch_date">Launch</th>
+                      <th data-sort-col="length_mi" class="num">Miles</th>
+                      <th data-sort-col="mph_pre" class="num">Before mph</th>
+                      <th data-sort-col="mph_post" class="num">After mph</th>
+                      <th data-sort-col="pct_faster" class="num">Speed &Delta;</th>
+                      <th data-sort-col="minutes_saved" class="num">Min saved</th>
+                      <th data-sort-col="stuck_drop" class="num">Stuck %</th>
+                      <th data-sort-col="fwd_pct_faster" class="num">Dir 1 / Dir 2</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-section">
+              <div class="table-toolbar">
+                <h3>ACE &amp; ABLE bus camera launches (24 records / 19 routes)</h3>
+                <div class="table-controls-inline">
+                  <label class="toggle-check"><input type="checkbox" id="ace-clean-only"> Clean-only (n&nbsp;=&nbsp;9)</label>
+                  <input type="search" id="ace-table-search" class="table-search" placeholder="Filter route or status&hellip;">
+                </div>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table" id="ace-table">
+                  <thead>
+                    <tr>
+                      <th data-sort-col="route">Route</th>
+                      <th data-sort-col="program">Program</th>
+                      <th data-sort-col="date">Date</th>
+                      <th data-sort-col="tickets" class="num">Tickets</th>
+                      <th data-sort-col="yoy_pct" class="num">YoY %</th>
+                      <th data-sort-col="excess_pp" class="num">vs. Bronx (pp)</th>
+                      <th data-sort-col="clean_only">Clean</th>
+                      <th data-sort-col="status">Coverage note</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="table-section">
+              <div class="table-toolbar">
+                <h3>TSP smart-light deployments (34 events / 27 corridors)</h3>
+                <div class="table-controls-inline">
+                  <label class="toggle-check"><input type="checkbox" id="tsp-clean-only"> Clean-only (n&nbsp;=&nbsp;14)</label>
+                  <input type="search" id="tsp-table-search" class="table-search" placeholder="Filter route or street&hellip;">
+                </div>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table" id="tsp-table">
+                  <thead>
+                    <tr>
+                      <th data-sort-col="routes">Routes</th>
+                      <th data-sort-col="corridor">Corridor</th>
+                      <th data-sort-col="event_type">Event type</th>
+                      <th data-sort-col="date">Date</th>
+                      <th data-sort-col="yoy_pct" class="num">YoY %</th>
+                      <th data-sort-col="excess_pp" class="num">vs. Bronx (pp)</th>
+                      <th data-sort-col="clean_only">Clean</th>
+                    </tr>
+                  </thead>
+                  <tbody></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-title">Bronx Bus Upgrades</p>
+        <p class="footer-note">
+          Built with MTA Bus Time GPS archives, NYC DOT Bus Lanes &amp; Automated Camera Enforcement logs, NYC Open Data 3D Building Footprints (<code>5zhs-2jue</code>), and 47 months of MTA monthly route speed data. Runs 100% locally with zero trackers or external dependencies.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Back to top</a>
+        <a href="#find-my-bus">Find My Bus</a>
+        <a href="#bronx-map">Map</a>
+        <a href="#all-corridors">All 26 Posters</a>
+        <a href="#methods">Methods</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== POSTER LIGHTBOX ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <div class="lightbox-heading">
+          <h3 id="lightbox-title">Poster</h3>
+          <p id="lightbox-caption"></p>
+        </div>
+        <div class="lightbox-actions">
+          <button type="button" class="lb-btn" id="lightbox-prev" aria-label="Previous image">&larr; Prev</button>
+          <button type="button" class="lb-btn" id="lightbox-next" aria-label="Next image">Next &rarr;</button>
+          <a class="lb-btn" id="lightbox-download" href="#" download>Open PNG</a>
+          <button type="button" class="lb-btn lb-close" id="lightbox-close" data-lightbox-close aria-label="Close lightbox">&times; Close</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

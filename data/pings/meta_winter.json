@@ -1,0 +1,1572 @@
+{
+  "schema": {
+    "ts_utc": "int64",
+    "local_date": "string",
+    "local_hour": "int8",
+    "route_id_raw": "string",
+    "route_id_base": "string",
+    "trip_id": "string",
+    "direction_id": "int8",
+    "vehicle_id": "string",
+    "lat": "double",
+    "lon": "double",
+    "stop_id": "string"
+  },
+  "source": "https://busobservatory-lake.s3.amazonaws.com/feeds/nyct_mta_bus_gtfsrt/",
+  "timezone": "America/New_York",
+  "compression": "ZSTD",
+  "filters": {
+    "days": "Mon-Fri (dayofweek < 5)",
+    "hours": "6 <= local_hour < 20 (6..19)",
+    "routes": "route_id_base == 'B41' or route_id_base.startswith('BX') (after stripping MTA NYCT_/MTABC_, uppercase, strip, rstrip('+'))",
+    "non_null_required": [
+      "lat",
+      "lon",
+      "ts_utc",
+      "vehicle_id"
+    ],
+    "dedup_key": [
+      "trip_id",
+      "vehicle_id",
+      "ts_utc"
+    ]
+  },
+  "windows": {
+    "win_2026_nov": {
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2026_nov.parquet",
+      "file_size_bytes": 34397036,
+      "file_size_mb": 32.8,
+      "s3_date_range": [
+        "2026-11-09",
+        "2026-11-20"
+      ],
+      "s3_file_count": 12,
+      "raw_total_rows_scanned": 33488415,
+      "duplicates_dropped_pre_date_filter": 13135,
+      "row_count": 3339598,
+      "duplicates_remaining": 0,
+      "local_dates_kept": [
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18"
+      ],
+      "days_kept_count": 7,
+      "hour_range": [
+        6,
+        19
+      ],
+      "full_6_to_19_coverage_all_kept_dates": true,
+      "hour_gaps": [],
+      "intraday_gaps_gt_300s": [],
+      "min_hourly_rows_cell": {
+        "date": "2026-11-09",
+        "hour": 6,
+        "rows": 23343
+      },
+      "unique_route_count_base": 55,
+      "unique_routes_base": [
+        "B41",
+        "BX1",
+        "BX10",
+        "BX11",
+        "BX12",
+        "BX13",
+        "BX15",
+        "BX16",
+        "BX17",
+        "BX18A",
+        "BX18B",
+        "BX19",
+        "BX2",
+        "BX20",
+        "BX21",
+        "BX22",
+        "BX23",
+        "BX24",
+        "BX25",
+        "BX26",
+        "BX27",
+        "BX28",
+        "BX29",
+        "BX3",
+        "BX30",
+        "BX31",
+        "BX32",
+        "BX33",
+        "BX34",
+        "BX35",
+        "BX36",
+        "BX38",
+        "BX39",
+        "BX4",
+        "BX40",
+        "BX41",
+        "BX42",
+        "BX46",
+        "BX4A",
+        "BX5",
+        "BX6",
+        "BX7",
+        "BX8",
+        "BX9",
+        "BXM1",
+        "BXM10",
+        "BXM11",
+        "BXM18",
+        "BXM2",
+        "BXM3",
+        "BXM4",
+        "BXM6",
+        "BXM7",
+        "BXM8",
+        "BXM9"
+      ],
+      "unique_route_count_raw": 58,
+      "key_route_row_counts_base": {
+        "B41": 198426,
+        "BX36": 145460,
+        "BX12": 155515
+      },
+      "key_route_row_counts_raw": {
+        "B41": 198426,
+        "BX36": 145460,
+        "BX12": 38578,
+        "BX12+": 116937
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "lat_range": [
+        40.607056,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "notes": "Excludes 2026-11-11 (Veterans Day); 7 normal weekdays. 2026-11-19 (482,814 rows, 14/14 hrs) was also covered by S3 range and skipped to match win_2025_nov (7 normal weekdays).",
+      "all_observed_weekdays_post_dedup": {
+        "2026-11-09": {
+          "kept": true,
+          "rows": 473819,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-10": {
+          "kept": true,
+          "rows": 481925,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-11": {
+          "kept": false,
+          "rows": 474456,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-12": {
+          "kept": true,
+          "rows": 475414,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-13": {
+          "kept": true,
+          "rows": 475074,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-16": {
+          "kept": true,
+          "rows": 473382,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-17": {
+          "kept": true,
+          "rows": 475552,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-18": {
+          "kept": true,
+          "rows": 484432,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-19": {
+          "kept": false,
+          "rows": 482814,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-11-20": {
+          "kept": false,
+          "rows": 228096,
+          "min_hour": 6,
+          "max_hour": 13,
+          "hours_present_count": 8
+        }
+      },
+      "per_kept_date_coverage": {
+        "2026-11-09": {
+          "rows": 473819,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 23343,
+          "max_hourly_rows": 42687,
+          "hourly_rows": {
+            "6": 23343,
+            "7": 38597,
+            "8": 42687,
+            "9": 34511,
+            "10": 28111,
+            "11": 26721,
+            "12": 28472,
+            "13": 29799,
+            "14": 32972,
+            "15": 37480,
+            "16": 40163,
+            "17": 42236,
+            "18": 38367,
+            "19": 30360
+          }
+        },
+        "2026-11-10": {
+          "rows": 481925,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24401,
+          "max_hourly_rows": 43546,
+          "hourly_rows": {
+            "6": 24401,
+            "7": 40249,
+            "8": 43546,
+            "9": 35718,
+            "10": 28584,
+            "11": 27204,
+            "12": 28757,
+            "13": 30100,
+            "14": 33301,
+            "15": 37573,
+            "16": 40318,
+            "17": 42328,
+            "18": 39354,
+            "19": 30492
+          }
+        },
+        "2026-11-12": {
+          "rows": 475414,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24959,
+          "max_hourly_rows": 43288,
+          "hourly_rows": {
+            "6": 24959,
+            "7": 40310,
+            "8": 43288,
+            "9": 34928,
+            "10": 28081,
+            "11": 27080,
+            "12": 28523,
+            "13": 29419,
+            "14": 32838,
+            "15": 36816,
+            "16": 39469,
+            "17": 40322,
+            "18": 38574,
+            "19": 30807
+          }
+        },
+        "2026-11-13": {
+          "rows": 475074,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24501,
+          "max_hourly_rows": 42501,
+          "hourly_rows": {
+            "6": 24501,
+            "7": 39644,
+            "8": 42501,
+            "9": 34350,
+            "10": 28331,
+            "11": 27353,
+            "12": 28505,
+            "13": 29343,
+            "14": 32874,
+            "15": 37112,
+            "16": 39594,
+            "17": 41762,
+            "18": 38526,
+            "19": 30678
+          }
+        },
+        "2026-11-16": {
+          "rows": 473382,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 23887,
+          "max_hourly_rows": 43330,
+          "hourly_rows": {
+            "6": 23887,
+            "7": 39730,
+            "8": 43330,
+            "9": 34335,
+            "10": 28362,
+            "11": 26169,
+            "12": 27648,
+            "13": 28954,
+            "14": 32220,
+            "15": 36959,
+            "16": 40608,
+            "17": 42501,
+            "18": 38663,
+            "19": 30016
+          }
+        },
+        "2026-11-17": {
+          "rows": 475552,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24330,
+          "max_hourly_rows": 43749,
+          "hourly_rows": {
+            "6": 24330,
+            "7": 39877,
+            "8": 43749,
+            "9": 34638,
+            "10": 28074,
+            "11": 26506,
+            "12": 27656,
+            "13": 29434,
+            "14": 32605,
+            "15": 37077,
+            "16": 40400,
+            "17": 42082,
+            "18": 38794,
+            "19": 30330
+          }
+        },
+        "2026-11-18": {
+          "rows": 484432,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 25187,
+          "max_hourly_rows": 44189,
+          "hourly_rows": {
+            "6": 25187,
+            "7": 40595,
+            "8": 44189,
+            "9": 35902,
+            "10": 28812,
+            "11": 27672,
+            "12": 28522,
+            "13": 29871,
+            "14": 33397,
+            "15": 37668,
+            "16": 40386,
+            "17": 42605,
+            "18": 39095,
+            "19": 30531
+          }
+        }
+      }
+    },
+    "win_2025_nov": {
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2025_nov.parquet",
+      "file_size_bytes": 34835985,
+      "file_size_mb": 33.22,
+      "s3_date_range": [
+        "2025-11-10",
+        "2025-11-20"
+      ],
+      "s3_file_count": 11,
+      "raw_total_rows_scanned": 30417616,
+      "duplicates_dropped_pre_date_filter": 16674,
+      "row_count": 3383369,
+      "duplicates_remaining": 0,
+      "local_dates_kept": [
+        "2025-11-10",
+        "2025-11-12",
+        "2025-11-13",
+        "2025-11-14",
+        "2025-11-17",
+        "2025-11-18",
+        "2025-11-19"
+      ],
+      "days_kept_count": 7,
+      "hour_range": [
+        6,
+        19
+      ],
+      "full_6_to_19_coverage_all_kept_dates": true,
+      "hour_gaps": [],
+      "intraday_gaps_gt_300s": [],
+      "min_hourly_rows_cell": {
+        "date": "2025-11-17",
+        "hour": 6,
+        "rows": 24422
+      },
+      "unique_route_count_base": 55,
+      "unique_routes_base": [
+        "B41",
+        "BX1",
+        "BX10",
+        "BX11",
+        "BX12",
+        "BX13",
+        "BX15",
+        "BX16",
+        "BX17",
+        "BX18A",
+        "BX18B",
+        "BX19",
+        "BX2",
+        "BX20",
+        "BX21",
+        "BX22",
+        "BX23",
+        "BX24",
+        "BX25",
+        "BX26",
+        "BX27",
+        "BX28",
+        "BX29",
+        "BX3",
+        "BX30",
+        "BX31",
+        "BX32",
+        "BX33",
+        "BX34",
+        "BX35",
+        "BX36",
+        "BX38",
+        "BX39",
+        "BX4",
+        "BX40",
+        "BX41",
+        "BX42",
+        "BX46",
+        "BX4A",
+        "BX5",
+        "BX6",
+        "BX7",
+        "BX8",
+        "BX9",
+        "BXM1",
+        "BXM10",
+        "BXM11",
+        "BXM18",
+        "BXM2",
+        "BXM3",
+        "BXM4",
+        "BXM6",
+        "BXM7",
+        "BXM8",
+        "BXM9"
+      ],
+      "unique_route_count_raw": 58,
+      "key_route_row_counts_base": {
+        "B41": 202386,
+        "BX36": 143021,
+        "BX12": 161094
+      },
+      "key_route_row_counts_raw": {
+        "B41": 202386,
+        "BX36": 143021,
+        "BX12": 43258,
+        "BX12+": 117836
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "lat_range": [
+        40.607315,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "notes": "Excludes 2025-11-11 (Veterans Day); 7 normal weekdays.",
+      "all_observed_weekdays_post_dedup": {
+        "2025-11-10": {
+          "kept": true,
+          "rows": 484856,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-11": {
+          "kept": false,
+          "rows": 479698,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-12": {
+          "kept": true,
+          "rows": 485906,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-13": {
+          "kept": true,
+          "rows": 485133,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-14": {
+          "kept": true,
+          "rows": 478720,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-17": {
+          "kept": true,
+          "rows": 480718,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-18": {
+          "kept": true,
+          "rows": 482295,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-19": {
+          "kept": true,
+          "rows": 485741,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-11-20": {
+          "kept": false,
+          "rows": 229507,
+          "min_hour": 6,
+          "max_hour": 13,
+          "hours_present_count": 8
+        }
+      },
+      "per_kept_date_coverage": {
+        "2025-11-10": {
+          "rows": 484856,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24553,
+          "max_hourly_rows": 43139,
+          "hourly_rows": {
+            "6": 24553,
+            "7": 39260,
+            "8": 43093,
+            "9": 35158,
+            "10": 29128,
+            "11": 27730,
+            "12": 28829,
+            "13": 30483,
+            "14": 34425,
+            "15": 38193,
+            "16": 41517,
+            "17": 43139,
+            "18": 39312,
+            "19": 30036
+          }
+        },
+        "2025-11-12": {
+          "rows": 485906,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 25138,
+          "max_hourly_rows": 43111,
+          "hourly_rows": {
+            "6": 25138,
+            "7": 40218,
+            "8": 43111,
+            "9": 35949,
+            "10": 29083,
+            "11": 27809,
+            "12": 28910,
+            "13": 30375,
+            "14": 33444,
+            "15": 38348,
+            "16": 40835,
+            "17": 42460,
+            "18": 39607,
+            "19": 30619
+          }
+        },
+        "2025-11-13": {
+          "rows": 485133,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24519,
+          "max_hourly_rows": 43195,
+          "hourly_rows": {
+            "6": 24519,
+            "7": 39952,
+            "8": 43195,
+            "9": 36044,
+            "10": 29267,
+            "11": 28218,
+            "12": 29001,
+            "13": 30319,
+            "14": 33234,
+            "15": 38474,
+            "16": 40730,
+            "17": 42425,
+            "18": 39243,
+            "19": 30512
+          }
+        },
+        "2025-11-14": {
+          "rows": 478720,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24497,
+          "max_hourly_rows": 42325,
+          "hourly_rows": {
+            "6": 24497,
+            "7": 39457,
+            "8": 42325,
+            "9": 34338,
+            "10": 28392,
+            "11": 27573,
+            "12": 28718,
+            "13": 30121,
+            "14": 33476,
+            "15": 38475,
+            "16": 40953,
+            "17": 42263,
+            "18": 37836,
+            "19": 30296
+          }
+        },
+        "2025-11-17": {
+          "rows": 480718,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24422,
+          "max_hourly_rows": 42826,
+          "hourly_rows": {
+            "6": 24422,
+            "7": 38370,
+            "8": 41678,
+            "9": 34535,
+            "10": 28635,
+            "11": 27735,
+            "12": 28737,
+            "13": 30095,
+            "14": 34144,
+            "15": 38219,
+            "16": 40995,
+            "17": 42826,
+            "18": 39748,
+            "19": 30579
+          }
+        },
+        "2025-11-18": {
+          "rows": 482295,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24632,
+          "max_hourly_rows": 43311,
+          "hourly_rows": {
+            "6": 24632,
+            "7": 39864,
+            "8": 43311,
+            "9": 35385,
+            "10": 29226,
+            "11": 27828,
+            "12": 29159,
+            "13": 30170,
+            "14": 33426,
+            "15": 37651,
+            "16": 40395,
+            "17": 41801,
+            "18": 38983,
+            "19": 30464
+          }
+        },
+        "2025-11-19": {
+          "rows": 485741,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24861,
+          "max_hourly_rows": 43856,
+          "hourly_rows": {
+            "6": 24861,
+            "7": 39961,
+            "8": 43856,
+            "9": 36169,
+            "10": 29126,
+            "11": 27435,
+            "12": 28434,
+            "13": 30107,
+            "14": 33841,
+            "15": 38099,
+            "16": 40645,
+            "17": 42279,
+            "18": 39727,
+            "19": 31201
+          }
+        }
+      }
+    },
+    "win_2026_dec": {
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2026_dec.parquet",
+      "file_size_bytes": 39481617,
+      "file_size_mb": 37.65,
+      "s3_date_range": [
+        "2026-12-14",
+        "2026-12-25"
+      ],
+      "s3_file_count": 12,
+      "raw_total_rows_scanned": 32710397,
+      "duplicates_dropped_pre_date_filter": 11651,
+      "row_count": 3841212,
+      "duplicates_remaining": 0,
+      "local_dates_kept": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "days_kept_count": 8,
+      "hour_range": [
+        6,
+        19
+      ],
+      "full_6_to_19_coverage_all_kept_dates": true,
+      "hour_gaps": [],
+      "intraday_gaps_gt_300s": [],
+      "min_hourly_rows_cell": {
+        "date": "2026-12-18",
+        "hour": 6,
+        "rows": 24215
+      },
+      "unique_route_count_base": 55,
+      "unique_routes_base": [
+        "B41",
+        "BX1",
+        "BX10",
+        "BX11",
+        "BX12",
+        "BX13",
+        "BX15",
+        "BX16",
+        "BX17",
+        "BX18A",
+        "BX18B",
+        "BX19",
+        "BX2",
+        "BX20",
+        "BX21",
+        "BX22",
+        "BX23",
+        "BX24",
+        "BX25",
+        "BX26",
+        "BX27",
+        "BX28",
+        "BX29",
+        "BX3",
+        "BX30",
+        "BX31",
+        "BX32",
+        "BX33",
+        "BX34",
+        "BX35",
+        "BX36",
+        "BX38",
+        "BX39",
+        "BX4",
+        "BX40",
+        "BX41",
+        "BX42",
+        "BX46",
+        "BX4A",
+        "BX5",
+        "BX6",
+        "BX7",
+        "BX8",
+        "BX9",
+        "BXM1",
+        "BXM10",
+        "BXM11",
+        "BXM18",
+        "BXM2",
+        "BXM3",
+        "BXM4",
+        "BXM6",
+        "BXM7",
+        "BXM8",
+        "BXM9"
+      ],
+      "unique_route_count_raw": 58,
+      "key_route_row_counts_base": {
+        "B41": 239152,
+        "BX36": 156496,
+        "BX12": 178762
+      },
+      "key_route_row_counts_raw": {
+        "B41": 239152,
+        "BX36": 156496,
+        "BX12": 46588,
+        "BX12+": 132174
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "lat_range": [
+        40.60709,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "notes": "8 post-Fordham opening weekdays, avoiding 2026-12-24 Christmas Eve.",
+      "all_observed_weekdays_post_dedup": {
+        "2026-12-14": {
+          "kept": true,
+          "rows": 479724,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-15": {
+          "kept": true,
+          "rows": 483493,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-16": {
+          "kept": true,
+          "rows": 482562,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-17": {
+          "kept": true,
+          "rows": 480984,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-18": {
+          "kept": true,
+          "rows": 471920,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-21": {
+          "kept": true,
+          "rows": 481078,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-22": {
+          "kept": true,
+          "rows": 479095,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-23": {
+          "kept": true,
+          "rows": 482356,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-24": {
+          "kept": false,
+          "rows": 422188,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2026-12-25": {
+          "kept": false,
+          "rows": 101733,
+          "min_hour": 6,
+          "max_hour": 13,
+          "hours_present_count": 8
+        }
+      },
+      "per_kept_date_coverage": {
+        "2026-12-14": {
+          "rows": 479724,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24716,
+          "max_hourly_rows": 43736,
+          "hourly_rows": {
+            "6": 24716,
+            "7": 40526,
+            "8": 43736,
+            "9": 35025,
+            "10": 28647,
+            "11": 27138,
+            "12": 28449,
+            "13": 29436,
+            "14": 33193,
+            "15": 37539,
+            "16": 40376,
+            "17": 41216,
+            "18": 39033,
+            "19": 30694
+          }
+        },
+        "2026-12-15": {
+          "rows": 483493,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 25422,
+          "max_hourly_rows": 43828,
+          "hourly_rows": {
+            "6": 25422,
+            "7": 40671,
+            "8": 43828,
+            "9": 35351,
+            "10": 28416,
+            "11": 27478,
+            "12": 28694,
+            "13": 30163,
+            "14": 33739,
+            "15": 38144,
+            "16": 40383,
+            "17": 41952,
+            "18": 38717,
+            "19": 30535
+          }
+        },
+        "2026-12-16": {
+          "rows": 482562,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 25379,
+          "max_hourly_rows": 44414,
+          "hourly_rows": {
+            "6": 25379,
+            "7": 41111,
+            "8": 44414,
+            "9": 35731,
+            "10": 28952,
+            "11": 27482,
+            "12": 28657,
+            "13": 29745,
+            "14": 33118,
+            "15": 37650,
+            "16": 39996,
+            "17": 41092,
+            "18": 38794,
+            "19": 30441
+          }
+        },
+        "2026-12-17": {
+          "rows": 480984,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24500,
+          "max_hourly_rows": 43047,
+          "hourly_rows": {
+            "6": 24500,
+            "7": 39742,
+            "8": 43047,
+            "9": 34805,
+            "10": 28450,
+            "11": 27835,
+            "12": 29031,
+            "13": 30018,
+            "14": 33972,
+            "15": 38463,
+            "16": 40196,
+            "17": 42101,
+            "18": 38329,
+            "19": 30495
+          }
+        },
+        "2026-12-18": {
+          "rows": 471920,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24215,
+          "max_hourly_rows": 42518,
+          "hourly_rows": {
+            "6": 24215,
+            "7": 39407,
+            "8": 42518,
+            "9": 34726,
+            "10": 28570,
+            "11": 27296,
+            "12": 28434,
+            "13": 29455,
+            "14": 32702,
+            "15": 36507,
+            "16": 39506,
+            "17": 40751,
+            "18": 37541,
+            "19": 30292
+          }
+        },
+        "2026-12-21": {
+          "rows": 481078,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24468,
+          "max_hourly_rows": 42853,
+          "hourly_rows": {
+            "6": 24468,
+            "7": 40068,
+            "8": 42853,
+            "9": 34597,
+            "10": 28801,
+            "11": 28113,
+            "12": 29342,
+            "13": 30542,
+            "14": 33597,
+            "15": 37378,
+            "16": 40220,
+            "17": 41997,
+            "18": 38662,
+            "19": 30440
+          }
+        },
+        "2026-12-22": {
+          "rows": 479095,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24891,
+          "max_hourly_rows": 42912,
+          "hourly_rows": {
+            "6": 24891,
+            "7": 40284,
+            "8": 42912,
+            "9": 34238,
+            "10": 28361,
+            "11": 27451,
+            "12": 28413,
+            "13": 29934,
+            "14": 33055,
+            "15": 37365,
+            "16": 40238,
+            "17": 41884,
+            "18": 39159,
+            "19": 30910
+          }
+        },
+        "2026-12-23": {
+          "rows": 482356,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 25327,
+          "max_hourly_rows": 42656,
+          "hourly_rows": {
+            "6": 25327,
+            "7": 40415,
+            "8": 42656,
+            "9": 34983,
+            "10": 28934,
+            "11": 27876,
+            "12": 28752,
+            "13": 29976,
+            "14": 33191,
+            "15": 38088,
+            "16": 40379,
+            "17": 41661,
+            "18": 39006,
+            "19": 31112
+          }
+        }
+      }
+    },
+    "win_2025_dec": {
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2025_dec.parquet",
+      "file_size_bytes": 32524923,
+      "file_size_mb": 31.02,
+      "s3_date_range": [
+        "2025-12-15",
+        "2025-12-25"
+      ],
+      "s3_file_count": 11,
+      "raw_total_rows_scanned": 28312678,
+      "duplicates_dropped_pre_date_filter": 11060,
+      "row_count": 3159574,
+      "duplicates_remaining": 0,
+      "local_dates_kept": [
+        "2025-12-15",
+        "2025-12-16",
+        "2025-12-17",
+        "2025-12-18",
+        "2025-12-19",
+        "2025-12-22",
+        "2025-12-23"
+      ],
+      "days_kept_count": 7,
+      "hour_range": [
+        6,
+        19
+      ],
+      "full_6_to_19_coverage_all_kept_dates": false,
+      "hour_gaps": [
+        {
+          "date": "2025-12-22",
+          "missing_hours": [
+            16
+          ]
+        }
+      ],
+      "intraday_gaps_gt_300s": [
+        {
+          "date": "2025-12-22",
+          "gap_s": 8180,
+          "from_local": "2025-12-22T15:20:47-05:00",
+          "to_local": "2025-12-22T17:37:07-05:00"
+        }
+      ],
+      "min_hourly_rows_cell": {
+        "date": "2025-12-22",
+        "hour": 15,
+        "rows": 10838
+      },
+      "unique_route_count_base": 56,
+      "unique_routes_base": [
+        "B41",
+        "BX1",
+        "BX10",
+        "BX11",
+        "BX12",
+        "BX13",
+        "BX15",
+        "BX16",
+        "BX17",
+        "BX18A",
+        "BX18B",
+        "BX19",
+        "BX2",
+        "BX20",
+        "BX21",
+        "BX22",
+        "BX23",
+        "BX24",
+        "BX25",
+        "BX26",
+        "BX27",
+        "BX28",
+        "BX29",
+        "BX3",
+        "BX30",
+        "BX31",
+        "BX32",
+        "BX33",
+        "BX34",
+        "BX35",
+        "BX36",
+        "BX38",
+        "BX39",
+        "BX4",
+        "BX40",
+        "BX41",
+        "BX42",
+        "BX46",
+        "BX4A",
+        "BX5",
+        "BX6",
+        "BX7",
+        "BX8",
+        "BX9",
+        "BX95",
+        "BXM1",
+        "BXM10",
+        "BXM11",
+        "BXM18",
+        "BXM2",
+        "BXM3",
+        "BXM4",
+        "BXM6",
+        "BXM7",
+        "BXM8",
+        "BXM9"
+      ],
+      "unique_route_count_raw": 59,
+      "key_route_row_counts_base": {
+        "B41": 195019,
+        "BX36": 134192,
+        "BX12": 146925
+      },
+      "key_route_row_counts_raw": {
+        "B41": 195019,
+        "BX36": 134192,
+        "BX12": 39924,
+        "BX12+": 107001
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "lat_range": [
+        40.607506,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014877,
+        -73.783409
+      ],
+      "notes": "7 normal weekdays, avoiding 2025-12-24 Christmas Eve. Source-side Bus Observatory outage on 2025-12-22 from 15:20:47 to 17:37:07 EST (8180s gap; hour 16 missing, hours 15 and 17 partial).",
+      "all_observed_weekdays_post_dedup": {
+        "2025-12-15": {
+          "kept": true,
+          "rows": 445088,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-16": {
+          "kept": true,
+          "rows": 463736,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-17": {
+          "kept": true,
+          "rows": 477774,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-18": {
+          "kept": true,
+          "rows": 467207,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-19": {
+          "kept": true,
+          "rows": 464806,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-22": {
+          "kept": true,
+          "rows": 374915,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 13
+        },
+        "2025-12-23": {
+          "kept": true,
+          "rows": 466048,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-24": {
+          "kept": false,
+          "rows": 415325,
+          "min_hour": 6,
+          "max_hour": 19,
+          "hours_present_count": 14
+        },
+        "2025-12-25": {
+          "kept": false,
+          "rows": 98001,
+          "min_hour": 6,
+          "max_hour": 13,
+          "hours_present_count": 8
+        }
+      },
+      "per_kept_date_coverage": {
+        "2025-12-15": {
+          "rows": 445088,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 21939,
+          "max_hourly_rows": 39600,
+          "hourly_rows": {
+            "6": 21939,
+            "7": 33666,
+            "8": 38061,
+            "9": 33480,
+            "10": 26840,
+            "11": 25420,
+            "12": 26981,
+            "13": 28536,
+            "14": 31256,
+            "15": 35304,
+            "16": 38300,
+            "17": 39600,
+            "18": 36487,
+            "19": 29218
+          }
+        },
+        "2025-12-16": {
+          "rows": 463736,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 23318,
+          "max_hourly_rows": 40957,
+          "hourly_rows": {
+            "6": 23318,
+            "7": 37267,
+            "8": 40957,
+            "9": 33662,
+            "10": 27760,
+            "11": 27149,
+            "12": 28331,
+            "13": 29751,
+            "14": 32999,
+            "15": 36989,
+            "16": 38453,
+            "17": 39912,
+            "18": 37323,
+            "19": 29865
+          }
+        },
+        "2025-12-17": {
+          "rows": 477774,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24134,
+          "max_hourly_rows": 42480,
+          "hourly_rows": {
+            "6": 24134,
+            "7": 39351,
+            "8": 42480,
+            "9": 34422,
+            "10": 28883,
+            "11": 27493,
+            "12": 28456,
+            "13": 30315,
+            "14": 33118,
+            "15": 37660,
+            "16": 40551,
+            "17": 41867,
+            "18": 38352,
+            "19": 30692
+          }
+        },
+        "2025-12-18": {
+          "rows": 467207,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 23757,
+          "max_hourly_rows": 41949,
+          "hourly_rows": {
+            "6": 23757,
+            "7": 38536,
+            "8": 41949,
+            "9": 34211,
+            "10": 27681,
+            "11": 26457,
+            "12": 27681,
+            "13": 29595,
+            "14": 32842,
+            "15": 36993,
+            "16": 39174,
+            "17": 40472,
+            "18": 37360,
+            "19": 30499
+          }
+        },
+        "2025-12-19": {
+          "rows": 464806,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 23825,
+          "max_hourly_rows": 41009,
+          "hourly_rows": {
+            "6": 23825,
+            "7": 38370,
+            "8": 41009,
+            "9": 33205,
+            "10": 27742,
+            "11": 26769,
+            "12": 27938,
+            "13": 29450,
+            "14": 32585,
+            "15": 36404,
+            "16": 39298,
+            "17": 40688,
+            "18": 37692,
+            "19": 29831
+          }
+        },
+        "2025-12-22": {
+          "rows": 374915,
+          "hours_present_count": 13,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [
+            16
+          ],
+          "min_hourly_rows": 10838,
+          "max_hourly_rows": 39900,
+          "hourly_rows": {
+            "6": 23322,
+            "7": 36893,
+            "8": 39900,
+            "9": 33157,
+            "10": 28196,
+            "11": 26981,
+            "12": 28089,
+            "13": 30101,
+            "14": 33064,
+            "15": 10838,
+            "17": 15192,
+            "18": 38622,
+            "19": 30560
+          }
+        },
+        "2025-12-23": {
+          "rows": 466048,
+          "hours_present_count": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "missing_hours": [],
+          "min_hourly_rows": 24380,
+          "max_hourly_rows": 41200,
+          "hourly_rows": {
+            "6": 24380,
+            "7": 38133,
+            "8": 41200,
+            "9": 33639,
+            "10": 27509,
+            "11": 27053,
+            "12": 28035,
+            "13": 29673,
+            "14": 32324,
+            "15": 36893,
+            "16": 39253,
+            "17": 40803,
+            "18": 37836,
+            "19": 29317
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+intervention_tier,scope,n_units,metric_type,median_pct,mean_pct,min_pct,max_pct,units,note
+Benchmark: Flatbush Ave Center-Running (BK),Corridor GPS (both dir),1,YoY harmonic speed %,34.99,34.99,34.99,34.99,b41_flatbush,Replication benchmark vs Vital City (+38%)
+Busways & Center/Median Exclusive (Bronx),Corridor GPS (both dir),3,YoY / pre-post harmonic speed %,18.02,17.69,13.77,21.27,"bx6_161st_st, bx36_tremont_busway, bx11_35_el_grant","bx6_161st_st (+45.7% EB / -0.3% WB), bx36_tremont_busway (+18.0%), bx11_35_el_grant (+13.8%)"
+Offset Bus Lanes (Bronx),Corridor GPS (both dir),4,YoY / pre-post harmonic speed %,9.82,8.82,2.77,12.89,"bx3_university_ave, bx41_webster_south, bx19_149th_st, bx12_fordham_offset",Incl. Fordham early 8-weekday read (+2.8%; +8.2% AM). Mature 3 only: median +10.0% (+9.6% to +12.9%)
+Mixed & Curbside Painted Lanes (Bronx),Corridor GPS,5,YoY / pre-post harmonic speed %,-0.1,-1.44,-10.88,2.68,"washington_bridge, bx5_story_ave, bx12_pelham_pkwy, bx28_38_gun_hill, bx6_hunts_point","Curbside, bridge lane (EB), short approach, and mixed Gun Hill corridor"
+Camera Enforcement Alone (Clean ACE-only),Route-wide MTA segments,9,Matched YoY % (excess vs Bronx pp),-2.14,-1.87,,,9 non-confounded Bronx ACE routes,Median excess vs Bronx baseline: -0.39 pp
+Signal Priority Alone (Clean TSP-only),Route-wide MTA segments,9,Matched YoY % (excess vs Bronx pp),-2.47,-1.56,,,9 non-confounded Bronx TSP corridors,"Median excess vs Bronx baseline: -0.83 pp; exceptions: BX41-Local (+2.62 pp), BX7 (+3.65 pp)"

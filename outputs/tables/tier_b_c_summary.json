@@ -1,0 +1,602 @@
+{
+  "metadata": {
+    "speed_datasets": [
+      "58t6-89vi (2023-01..2024-12)",
+      "kufs-yh3x (2025-01..2026-11)"
+    ],
+    "ridership_dataset": "gxb3-akrn (2026-01-01..2026-11-30 weekdays)",
+    "ace_registry": "ki2b-sg5y (24 Bronx rows, 19 unique routes)",
+    "tsp_registry": "iufa-jszv (29 Bronx rows)",
+    "ace_violations_dataset": "kh8p-hcbm (2022-11..2026-12)",
+    "filter": "weekday (Mon-Fri), daytime 06:00-19:59 (peak: 07-09, 16-19); harmonic speed = sum(dist*trips)/sum(tt*trips/60)",
+    "coverage_start": "2023-01",
+    "coverage_end": "2026-11",
+    "n_bronx_routes_plus_b41": 60,
+    "macro_confounders": {
+      "jan_2025_congestion_pricing_bronx_yoy_pct": 1.87,
+      "feb_2026_winter_storm_bronx_yoy_pct": -6.06,
+      "summer_vs_fall_2025_pct": 4.85
+    }
+  },
+  "tier_b1_ace_able": {
+    "total_bronx_rows": 24,
+    "unique_bronx_routes": 19,
+    "able_3m": {
+      "n": 2,
+      "mean": 0.72,
+      "median": 0.72,
+      "min": 0.34,
+      "max": 1.09,
+      "iqr_25": 0.53,
+      "iqr_75": 0.9
+    },
+    "able_routes_3m": [
+      {
+        "route": "BX35",
+        "implementation_date": "2023-05-01",
+        "pct_faster_3m": 0.34,
+        "excess_pct_faster_3m": -0.95
+      },
+      {
+        "route": "BX36",
+        "implementation_date": "2023-06-12",
+        "pct_faster_3m": 1.09,
+        "excess_pct_faster_3m": -0.31
+      }
+    ],
+    "ace_all_evaluated_3m": {
+      "n": 19,
+      "mean": -1.07,
+      "median": -1.16,
+      "min": -8.59,
+      "max": 2.23,
+      "iqr_25": -2.43,
+      "iqr_75": 1.2
+    },
+    "ace_all_evaluated_yoy": {
+      "n": 19,
+      "mean": -1.55,
+      "median": -1.36,
+      "min": -5.58,
+      "max": 3.26,
+      "iqr_25": -2.7,
+      "iqr_75": -0.72
+    },
+    "ace_all_evaluated_excess_yoy": {
+      "n": 19,
+      "mean": -0.89,
+      "median": -0.39,
+      "min": -6.98,
+      "max": 1.93,
+      "iqr_25": -1.33,
+      "iqr_75": -0.02
+    },
+    "ace_clean_only_yoy": {
+      "n": 9,
+      "mean": -1.87,
+      "median": -2.14,
+      "min": -5.58,
+      "max": 1.89,
+      "iqr_25": -3.49,
+      "iqr_75": -0.47
+    },
+    "ace_clean_only_excess_yoy": {
+      "n": 9,
+      "mean": -1.13,
+      "median": -0.39,
+      "min": -6.98,
+      "max": 0.7,
+      "iqr_25": -1.37,
+      "iqr_75": -0.06
+    },
+    "ace_clean_only_peak_yoy": {
+      "n": 9,
+      "mean": -2.1,
+      "median": -1.93,
+      "min": -5.67,
+      "max": 1.11,
+      "iqr_25": -3.69,
+      "iqr_75": -0.96
+    },
+    "ace_clean_only_routes": [
+      {
+        "route": "BX19",
+        "implementation_date": "2024-06-20",
+        "pct_faster_yoy": -0.47,
+        "excess_pct_faster_yoy": 0.68,
+        "pct_faster_3m": 1.47
+      },
+      {
+        "route": "BX41+",
+        "implementation_date": "2024-06-20",
+        "pct_faster_yoy": -2.14,
+        "excess_pct_faster_yoy": -1.02,
+        "pct_faster_3m": 0.96
+      },
+      {
+        "route": "BX5",
+        "implementation_date": "2025-05-27",
+        "pct_faster_yoy": 1.89,
+        "excess_pct_faster_yoy": 0.7,
+        "pct_faster_3m": 0.04
+      },
+      {
+        "route": "BX20",
+        "implementation_date": "2025-09-15",
+        "pct_faster_yoy": -5.58,
+        "excess_pct_faster_yoy": -6.98,
+        "pct_faster_3m": -8.59
+      },
+      {
+        "route": "BX7",
+        "implementation_date": "2025-09-15",
+        "pct_faster_yoy": -0.08,
+        "excess_pct_faster_yoy": -1.5,
+        "pct_faster_3m": -1.36
+      },
+      {
+        "route": "BX15",
+        "implementation_date": "2025-11-10",
+        "pct_faster_yoy": -3.68,
+        "excess_pct_faster_yoy": -0.39,
+        "pct_faster_3m": -3.97
+      },
+      {
+        "route": "BX9",
+        "implementation_date": "2025-11-10",
+        "pct_faster_yoy": -3.49,
+        "excess_pct_faster_yoy": -0.21,
+        "pct_faster_3m": -1.19
+      },
+      {
+        "route": "BX17",
+        "implementation_date": "2026-07-13",
+        "pct_faster_yoy": -0.98,
+        "excess_pct_faster_yoy": -0.06,
+        "pct_faster_3m": 1.28
+      },
+      {
+        "route": "BX21",
+        "implementation_date": "2026-08-17",
+        "pct_faster_yoy": -2.29,
+        "excess_pct_faster_yoy": -1.37,
+        "pct_faster_3m": -3.11
+      }
+    ],
+    "ace_confounded_yoy": {
+      "n": 10,
+      "mean": -1.27,
+      "median": -1.29,
+      "min": -4.73,
+      "max": 3.26,
+      "iqr_25": -1.82,
+      "iqr_75": -1.15
+    },
+    "ace_confounded_excess_yoy": {
+      "n": 10,
+      "mean": -0.67,
+      "median": -0.39,
+      "min": -4.17,
+      "max": 1.93,
+      "iqr_25": -1.2,
+      "iqr_75": -0.01
+    },
+    "ace_confounded_routes": [
+      {
+        "route": "BX12+",
+        "implementation_date": "2024-06-20",
+        "pct_faster_yoy": -1.15,
+        "excess_pct_faster_yoy": 0.01,
+        "confounded_note": "Pelham Pkwy curbside lanes (2023-12-27); TSP impl (BX12-SBS, 2024-10-01); Fordham Rd offset lanes launched 2026-12-11 (after 2026-11 data cutoff)"
+      },
+      {
+        "route": "BX36",
+        "implementation_date": "2024-06-20",
+        "pct_faster_yoy": -1.23,
+        "excess_pct_faster_yoy": -0.07,
+        "confounded_note": "Washington Bridge EB bus lane (2024-09-16); TSP impl (BX36, 2024-04-02); Queue jump Grand Concourse/E Tremont (2024-09-12)"
+      },
+      {
+        "route": "BX28",
+        "implementation_date": "2024-09-16",
+        "pct_faster_yoy": -3.11,
+        "excess_pct_faster_yoy": -2.53,
+        "confounded_note": "E Gun Hill Rd median/lanes (2023-10-31)"
+      },
+      {
+        "route": "BX35",
+        "implementation_date": "2024-09-16",
+        "pct_faster_yoy": -1.51,
+        "excess_pct_faster_yoy": -0.88,
+        "confounded_note": "Washington Bridge EB bus lane (2024-09-16)"
+      },
+      {
+        "route": "BX38",
+        "implementation_date": "2024-09-16",
+        "pct_faster_yoy": -1.92,
+        "excess_pct_faster_yoy": -1.3,
+        "confounded_note": "E Gun Hill Rd median/lanes (2023-10-31)"
+      },
+      {
+        "route": "BX6+",
+        "implementation_date": "2024-09-30",
+        "pct_faster_yoy": -4.73,
+        "excess_pct_faster_yoy": -4.17,
+        "confounded_note": "TSP Parameter Adjustment (BX6 (SBS), 2024-08-09)"
+      },
+      {
+        "route": "BX3",
+        "implementation_date": "2025-09-15",
+        "pct_faster_yoy": 3.26,
+        "excess_pct_faster_yoy": 1.93,
+        "confounded_note": "corridor_context:University Ave Phase 3 offset lanes (2023-12-01); Washington Bridge EB bus lane (2024-09-16); Queue jump W Kingsbridge/Jerome (2025-07-12); YoY spans 2024-12(58t6-89vi) to 2025(kufs-yh3x) + Jan 2025 Congestion Pricing"
+      },
+      {
+        "route": "BX2",
+        "implementation_date": "2025-10-13",
+        "pct_faster_yoy": -1.36,
+        "excess_pct_faster_yoy": -0.57,
+        "confounded_note": "TSP Parameter Adjustment (BX1/BX2, 2025-05-08); YoY spans 2024-12(58t6-89vi) to 2025(kufs-yh3x) + Jan 2025 Congestion Pricing"
+      },
+      {
+        "route": "BX22",
+        "implementation_date": "2025-10-13",
+        "pct_faster_yoy": 0.2,
+        "excess_pct_faster_yoy": 1.05,
+        "confounded_note": "TSP impl (BX22, 2025-10-10); YoY spans 2024-12(58t6-89vi) to 2025(kufs-yh3x) + Jan 2025 Congestion Pricing"
+      },
+      {
+        "route": "BX11",
+        "implementation_date": "2026-07-13",
+        "pct_faster_yoy": -1.15,
+        "excess_pct_faster_yoy": -0.22,
+        "confounded_note": "TSP impl (BX11, 2025-08-15); TSP Parameter Adjustment (BX11, 2026-04-10)"
+      }
+    ],
+    "total_bronx_ace_violation_sightings_2022_2026": 2368808,
+    "total_bronx_ace_violations_issued_2022_2026": 1345731
+  },
+  "tier_b2_tsp": {
+    "total_bronx_corridors_in_registry": 29,
+    "total_evaluation_rows": 34,
+    "in_core_window_events": 25,
+    "tsp_new_impl_all_3m": {
+      "n": 17,
+      "mean": 1.59,
+      "median": 0.65,
+      "min": -2.99,
+      "max": 13.41,
+      "iqr_25": -1.16,
+      "iqr_75": 2.55
+    },
+    "tsp_new_impl_all_yoy": {
+      "n": 16,
+      "mean": -0.55,
+      "median": -1.65,
+      "min": -3.9,
+      "max": 4.68,
+      "iqr_25": -2.53,
+      "iqr_75": 0.66
+    },
+    "tsp_new_impl_all_excess_yoy": {
+      "n": 16,
+      "mean": 0.11,
+      "median": 0.11,
+      "min": -3.18,
+      "max": 3.65,
+      "iqr_25": -1.06,
+      "iqr_75": 1.31
+    },
+    "tsp_clean_impl_only_yoy": {
+      "n": 9,
+      "mean": -1.56,
+      "median": -2.47,
+      "min": -3.9,
+      "max": 4.68,
+      "iqr_25": -2.89,
+      "iqr_75": -1.59
+    },
+    "tsp_clean_impl_only_excess_yoy": {
+      "n": 9,
+      "mean": -0.76,
+      "median": -0.83,
+      "min": -3.18,
+      "max": 2.62,
+      "iqr_25": -1.75,
+      "iqr_75": -0.02
+    },
+    "tsp_clean_impl_routes": [
+      {
+        "bus_route_raw": "BX21",
+        "event_date": "2024-03-20",
+        "pct_faster_yoy": -2.37,
+        "excess_pct_faster_yoy": -0.02,
+        "pct_faster_3m": -2.99
+      },
+      {
+        "bus_route_raw": "BX30",
+        "event_date": "2024-04-18",
+        "pct_faster_yoy": -2.89,
+        "excess_pct_faster_yoy": -1.01,
+        "pct_faster_3m": -2.04
+      },
+      {
+        "bus_route_raw": "BX40, BX42",
+        "event_date": "2024-06-13",
+        "pct_faster_yoy": -1.59,
+        "excess_pct_faster_yoy": -0.47,
+        "pct_faster_3m": 1.42
+      },
+      {
+        "bus_route_raw": "BX6-Local",
+        "event_date": "2024-08-12",
+        "pct_faster_yoy": -3.9,
+        "excess_pct_faster_yoy": -3.18,
+        "pct_faster_3m": 0.09
+      },
+      {
+        "bus_route_raw": "BX32",
+        "event_date": "2024-10-15",
+        "pct_faster_yoy": -2.47,
+        "excess_pct_faster_yoy": -2.78,
+        "pct_faster_3m": 1.41
+      },
+      {
+        "bus_route_raw": "BX17",
+        "event_date": "2024-11-06",
+        "pct_faster_yoy": 0.56,
+        "excess_pct_faster_yoy": -0.83,
+        "pct_faster_3m": 4.44
+      },
+      {
+        "bus_route_raw": "BX41-Local",
+        "event_date": "2024-12-02",
+        "pct_faster_yoy": 4.68,
+        "excess_pct_faster_yoy": 2.62,
+        "pct_faster_3m": 8.23
+      },
+      {
+        "bus_route_raw": "BX39",
+        "event_date": "2025-12-23",
+        "pct_faster_yoy": -3.33,
+        "excess_pct_faster_yoy": 0.55,
+        "pct_faster_3m": -1.59
+      },
+      {
+        "bus_route_raw": "BX27",
+        "event_date": "2026-08-21",
+        "pct_faster_yoy": -2.7,
+        "excess_pct_faster_yoy": -1.75,
+        "pct_faster_3m": -0.99
+      }
+    ],
+    "tsp_confounded_impl_yoy": {
+      "n": 7,
+      "mean": 0.75,
+      "median": 0.32,
+      "min": -1.88,
+      "max": 3.87,
+      "iqr_25": -0.75,
+      "iqr_75": 2.23
+    },
+    "tsp_confounded_impl_excess_yoy": {
+      "n": 7,
+      "mean": 1.24,
+      "median": 1.05,
+      "min": -1.2,
+      "max": 3.65,
+      "iqr_25": 0.45,
+      "iqr_75": 2.15
+    },
+    "tsp_adjustments_yoy": {
+      "n": 7,
+      "mean": -0.18,
+      "median": 0.12,
+      "min": -4.9,
+      "max": 3.91,
+      "iqr_25": -0.93,
+      "iqr_75": 0.74
+    },
+    "tsp_adjustments_excess_yoy": {
+      "n": 7,
+      "mean": -0.77,
+      "median": -0.28,
+      "min": -4.19,
+      "max": 2.19,
+      "iqr_25": -1.77,
+      "iqr_75": 0.2
+    },
+    "tsp_clean_all_events_yoy": {
+      "n": 14,
+      "mean": -0.78,
+      "median": -1.35,
+      "min": -3.9,
+      "max": 4.68,
+      "iqr_25": -2.64,
+      "iqr_75": 0.45
+    },
+    "tsp_clean_all_events_excess_yoy": {
+      "n": 14,
+      "mean": -0.62,
+      "median": -0.65,
+      "min": -3.18,
+      "max": 2.62,
+      "iqr_25": -1.65,
+      "iqr_75": -0.06
+    }
+  },
+  "physical_space_route_wide_context": {
+    "caveat": "WHOLE-ROUTE segment speeds dilute a short physical upgrade across the entire bus route length; use Wave 2 GPS corridor Marey results for exact upgraded-segment impacts (e.g. Vital City B41 Flatbush corridor = +38% faster).",
+    "route_wide_yoy": {
+      "n": 7,
+      "mean": 0.07,
+      "median": 0.05,
+      "min": -1.61,
+      "max": 2.55,
+      "iqr_25": -1.24,
+      "iqr_75": 1.0
+    },
+    "route_wide_excess_yoy": {
+      "n": 7,
+      "mean": 1.59,
+      "median": 1.72,
+      "min": -0.24,
+      "max": 3.56,
+      "iqr_25": 0.65,
+      "iqr_75": 2.41
+    },
+    "corridors": [
+      {
+        "slug": "b41_flatbush",
+        "routes": [
+          "B41"
+        ],
+        "launch_date": "2026-11-01",
+        "treatment_class": "Center-Running / Median",
+        "post_window": "2026-11",
+        "yoy_pre_window": "2025-11",
+        "n_months_yoy": 1,
+        "pct_faster_3m": 5.94,
+        "pct_faster_yoy": 2.55,
+        "bronx_pct_faster_yoy": -1.01,
+        "excess_pct_faster_yoy": 3.56,
+        "pre_yoy_mph": 6.333,
+        "post_yoy_mph": 6.494,
+        "note": "Brooklyn benchmark; Nov 2026 full launch (post=2026-11 only, 1 month)"
+      },
+      {
+        "slug": "bx36_tremont_busway",
+        "routes": [
+          "BX36"
+        ],
+        "launch_date": "2026-09-19",
+        "treatment_class": "Busway (6am-8pm)",
+        "post_window": "2026-10..2026-11",
+        "yoy_pre_window": "2025-10..2025-11",
+        "n_months_yoy": 2,
+        "pct_faster_3m": -0.19,
+        "pct_faster_yoy": 1.6,
+        "bronx_pct_faster_yoy": -1.43,
+        "excess_pct_faster_yoy": 3.03,
+        "pre_yoy_mph": 5.7844,
+        "post_yoy_mph": 5.8771,
+        "note": "Route-wide signal (post=2026-10..2026-11, 2 full months)"
+      },
+      {
+        "slug": "bx6_hunts_point",
+        "routes": [
+          "BX6",
+          "BX6+"
+        ],
+        "launch_date": "2025-11-12",
+        "treatment_class": "Curbside Bus Lanes (short)",
+        "post_window": "2025-12..2026-02",
+        "yoy_pre_window": "2024-12..2025-02",
+        "n_months_yoy": 3,
+        "pct_faster_3m": -1.13,
+        "pct_faster_yoy": -1.58,
+        "bronx_pct_faster_yoy": -3.37,
+        "excess_pct_faster_yoy": 1.79,
+        "pre_yoy_mph": 6.6979,
+        "post_yoy_mph": 6.5921,
+        "note": "Route-wide; includes Feb 2026 winter slowdown"
+      },
+      {
+        "slug": "washington_bridge",
+        "routes": [
+          "BX3",
+          "BX11",
+          "BX35",
+          "BX36"
+        ],
+        "launch_date": "2024-09-16",
+        "treatment_class": "Curbside Bus Lanes (Bridge)",
+        "post_window": "2024-10..2024-12",
+        "yoy_pre_window": "2023-10..2023-12",
+        "n_months_yoy": 3,
+        "pct_faster_3m": -2.14,
+        "pct_faster_yoy": -0.89,
+        "bronx_pct_faster_yoy": -0.65,
+        "excess_pct_faster_yoy": -0.24,
+        "pre_yoy_mph": 5.7471,
+        "post_yoy_mph": 5.696,
+        "note": "Route-wide across 4 bridge routes; overlaps ACE on BX35/BX36"
+      },
+      {
+        "slug": "bx12_pelham_pkwy",
+        "routes": [
+          "BX12",
+          "BX12+"
+        ],
+        "launch_date": "2023-12-27",
+        "treatment_class": "Curbside Bus Lanes",
+        "post_window": "2024-01..2024-03",
+        "yoy_pre_window": "2023-01..2023-03",
+        "n_months_yoy": 3,
+        "pct_faster_3m": 3.01,
+        "pct_faster_yoy": -1.61,
+        "bronx_pct_faster_yoy": -1.66,
+        "excess_pct_faster_yoy": 0.04,
+        "pre_yoy_mph": 8.8288,
+        "post_yoy_mph": 8.6866,
+        "note": "Route-wide; YoY post=2024-01..03 vs 2023-01..03"
+      },
+      {
+        "slug": "bx3_university_ave",
+        "routes": [
+          "BX3"
+        ],
+        "launch_date": "2023-12-01",
+        "treatment_class": "Offset Bus Lanes (Phase 3)",
+        "post_window": "2024-01..2024-03",
+        "yoy_pre_window": "2023-01..2023-03",
+        "n_months_yoy": 3,
+        "pct_faster_3m": 1.9,
+        "pct_faster_yoy": 0.05,
+        "bronx_pct_faster_yoy": -1.67,
+        "excess_pct_faster_yoy": 1.72,
+        "pre_yoy_mph": 6.7492,
+        "post_yoy_mph": 6.7529,
+        "note": "Route-wide; YoY post=2024-01..03 vs 2023-01..03"
+      },
+      {
+        "slug": "bx28_38_gun_hill",
+        "routes": [
+          "BX28",
+          "BX38"
+        ],
+        "launch_date": "2023-10-31",
+        "treatment_class": "Center-Running / Median (mixed)",
+        "post_window": "2023-11..2024-01",
+        "yoy_pre_window": "2023-01",
+        "n_months_yoy": 1,
+        "pct_faster_3m": 0.49,
+        "pct_faster_yoy": 0.39,
+        "bronx_pct_faster_yoy": -0.87,
+        "excess_pct_faster_yoy": 1.26,
+        "pre_yoy_mph": 6.6807,
+        "post_yoy_mph": 6.7068,
+        "note": "Route-wide; YoY covers 1 matched month only (2023-01 vs 2024-01); \u00b13m is 2023-07..09 vs 2023-11..2024-01"
+      }
+    ],
+    "external_benchmark": {
+      "slug": "b41_flatbush_vital_city_corridor",
+      "corridor_pct_faster": 38.0,
+      "trips_over_10min_before_pct": 25.0,
+      "trips_over_10min_after_pct": 2.0
+    }
+  },
+  "tier_c_upcoming_highlights": {
+    "grand_concourse_all_mph": 5.83,
+    "grand_concourse_slowest": "BX2 Local (N): GRAND CONCOURSE/EAST TREMONT AV -> GRAND CONCOURSE/E FORDHAM RD",
+    "grand_concourse_slowest_mph": 4.056,
+    "e161st_core_eb_mph": 6.833,
+    "e161st_core_wb_mph": 4.486,
+    "e161st_wb_vs_eb_speed_pct": -34.3,
+    "e161st_sbs_eb_mph": 6.299,
+    "e161st_sbs_wb_mph": 5.79,
+    "bailey_sedgwick_bx12_mph": 4.883,
+    "jerome_el_target_mph": 6.466,
+    "jerome_el_bx32_extended_slowest_mph": 4.711
+  }
+}

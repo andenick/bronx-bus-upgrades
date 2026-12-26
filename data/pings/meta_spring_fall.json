@@ -1,0 +1,1756 @@
+{
+  "generated_at_utc": "2026-12-25T22:08:31.032084+00:00",
+  "source": "Cornell Tech Bus Observatory S3 (feeds/nyct_mta_bus_gtfsrt/COMPACTED_*)",
+  "timezone_filter": "America/New_York, Mon-Fri, 06 <= local_hour < 20",
+  "route_filter": "B41 or BX* (after stripping MTA NYCT_/MTABC_, uppercase, rstrip('+'))",
+  "dedup_key": [
+    "trip_id",
+    "vehicle_id",
+    "ts_utc"
+  ],
+  "compression": "zstd",
+  "canonical_schema": [
+    {
+      "name": "ts_utc",
+      "type": "int64",
+      "nullable": true
+    },
+    {
+      "name": "local_date",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "local_hour",
+      "type": "int8",
+      "nullable": true
+    },
+    {
+      "name": "route_id_raw",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "route_id_base",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "trip_id",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "direction_id",
+      "type": "int8",
+      "nullable": true
+    },
+    {
+      "name": "vehicle_id",
+      "type": "string",
+      "nullable": true
+    },
+    {
+      "name": "lat",
+      "type": "double",
+      "nullable": true
+    },
+    {
+      "name": "lon",
+      "type": "double",
+      "nullable": true
+    },
+    {
+      "name": "stop_id",
+      "type": "string",
+      "nullable": true
+    }
+  ],
+  "windows": {
+    "win_2026_spr": {
+      "window": "win_2026_spr",
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2026_spr.parquet",
+      "output_bytes": 38464360,
+      "output_mb": 38.46,
+      "compression_verified": "ZSTD",
+      "s3_date_range": [
+        "2026-04-27",
+        "2026-05-07"
+      ],
+      "keep_date_range": [
+        "2026-04-27",
+        "2026-05-06"
+      ],
+      "excluded_dates": [],
+      "expected_weekdays": 8,
+      "expected_dates": [
+        "2026-04-27",
+        "2026-04-28",
+        "2026-04-29",
+        "2026-04-30",
+        "2026-05-01",
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-06"
+      ],
+      "observed_dates": [
+        "2026-04-27",
+        "2026-04-28",
+        "2026-04-29",
+        "2026-04-30",
+        "2026-05-01",
+        "2026-05-04",
+        "2026-05-05",
+        "2026-05-06"
+      ],
+      "missing_expected_dates": [],
+      "s3_files_found": 11,
+      "s3_missing_dates": [],
+      "s3_total_download_mb": 1280.0,
+      "raw_rows_total_all_routes": 29706238,
+      "pre_dedup_rows": 3717497,
+      "duplicates_dropped": 16955,
+      "elapsed_s": 109.9,
+      "s3_files": [
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-04-27_18:03:39.parquet",
+          "raw_rows": 2389237,
+          "kept_rows": 249295,
+          "mb": 100.2,
+          "elapsed_s": 13.5
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-04-28_18:03:45.parquet",
+          "raw_rows": 2957018,
+          "kept_rows": 469369,
+          "mb": 129.3,
+          "elapsed_s": 76.8
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-04-29_18:03:47.parquet",
+          "raw_rows": 2967924,
+          "kept_rows": 469219,
+          "mb": 129.9,
+          "elapsed_s": 76.7
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-04-30_18:03:37.parquet",
+          "raw_rows": 2972840,
+          "kept_rows": 470639,
+          "mb": 130.2,
+          "elapsed_s": 55.8
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-01_18:03:33.parquet",
+          "raw_rows": 2965160,
+          "kept_rows": 465720,
+          "mb": 129.7,
+          "elapsed_s": 76.4
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-02_18:03:14.parquet",
+          "raw_rows": 2432239,
+          "kept_rows": 208341,
+          "mb": 103.1,
+          "elapsed_s": 79.4
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-03_18:03:08.parquet",
+          "raw_rows": 1852672,
+          "kept_rows": 0,
+          "mb": 73.8,
+          "elapsed_s": 14.9
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-04_18:03:38.parquet",
+          "raw_rows": 2353521,
+          "kept_rows": 250651,
+          "mb": 98.5,
+          "elapsed_s": 60.2
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-05_18:03:48.parquet",
+          "raw_rows": 2929079,
+          "kept_rows": 461248,
+          "mb": 128.0,
+          "elapsed_s": 23.5
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-06_18:03:43.parquet",
+          "raw_rows": 2946090,
+          "kept_rows": 458672,
+          "mb": 128.8,
+          "elapsed_s": 19.1
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-05-07_18:03:35.parquet",
+          "raw_rows": 2940458,
+          "kept_rows": 214343,
+          "mb": 128.5,
+          "elapsed_s": 18.8
+        }
+      ],
+      "post_dedup_rows": 3700542,
+      "remaining_dups_check": 0,
+      "ts_utc_min": 1777284000,
+      "ts_utc_max": 1778111999,
+      "ts_utc_min_iso": "2026-04-27T10:00:00+00:00",
+      "ts_utc_max_iso": "2026-05-06T23:59:59+00:00",
+      "hours_observed": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rows_per_date": {
+        "2026-04-27": 464281,
+        "2026-04-28": 465078,
+        "2026-04-29": 471015,
+        "2026-04-30": 468113,
+        "2026-05-01": 453784,
+        "2026-05-04": 463991,
+        "2026-05-05": 457494,
+        "2026-05-06": 456786
+      },
+      "hourly_coverage_per_date": {
+        "2026-04-27": {
+          "rows": 464281,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23440,
+          "max_rows_in_hour": 41234,
+          "missing_hours": []
+        },
+        "2026-04-28": {
+          "rows": 465078,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24031,
+          "max_rows_in_hour": 41761,
+          "missing_hours": []
+        },
+        "2026-04-29": {
+          "rows": 471015,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23863,
+          "max_rows_in_hour": 42539,
+          "missing_hours": []
+        },
+        "2026-04-30": {
+          "rows": 468113,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24023,
+          "max_rows_in_hour": 42077,
+          "missing_hours": []
+        },
+        "2026-05-01": {
+          "rows": 453784,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23610,
+          "max_rows_in_hour": 41105,
+          "missing_hours": []
+        },
+        "2026-05-04": {
+          "rows": 463991,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23614,
+          "max_rows_in_hour": 41055,
+          "missing_hours": []
+        },
+        "2026-05-05": {
+          "rows": 457494,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23637,
+          "max_rows_in_hour": 40784,
+          "missing_hours": []
+        },
+        "2026-05-06": {
+          "rows": 456786,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23122,
+          "max_rows_in_hour": 40842,
+          "missing_hours": []
+        }
+      },
+      "rows_per_hour": {
+        "6": 189340,
+        "7": 308420,
+        "8": 330619,
+        "9": 270632,
+        "10": 220819,
+        "11": 210874,
+        "12": 219528,
+        "13": 232847,
+        "14": 254681,
+        "15": 287900,
+        "16": 312651,
+        "17": 326684,
+        "18": 298361,
+        "19": 237186
+      },
+      "unique_routes_raw": 58,
+      "unique_routes_base": 55,
+      "unique_vehicles": 1222,
+      "unique_trips": 9217,
+      "direction_id_unique": [
+        0,
+        1
+      ],
+      "lat_range": [
+        40.607506,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "key_route_counts_raw": {
+        "B41": 221072,
+        "BX3": 77063,
+        "BX5": 53130,
+        "BX6": 69994,
+        "BX6+": 66106,
+        "BX11": 106952,
+        "BX12": 41514,
+        "BX12+": 130834,
+        "BX13": 68412,
+        "BX19": 129693,
+        "BX28": 80421,
+        "BX35": 86265,
+        "BX36": 151681,
+        "BX38": 56221,
+        "BX41": 48480,
+        "BX41+": 58410
+      },
+      "key_route_counts_base": {
+        "B41": 221072,
+        "BX11": 106952,
+        "BX12": 172348,
+        "BX13": 68412,
+        "BX19": 129693,
+        "BX28": 80421,
+        "BX3": 77063,
+        "BX35": 86265,
+        "BX36": 151681,
+        "BX38": 56221,
+        "BX41": 106890,
+        "BX5": 53130,
+        "BX6": 136100
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "notes": "Spring 2026 baseline (Apr 27-May 6, 2026)."
+    },
+    "win_2025_oct": {
+      "window": "win_2025_oct",
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2025_oct.parquet",
+      "output_bytes": 35260366,
+      "output_mb": 35.26,
+      "compression_verified": "ZSTD",
+      "s3_date_range": [
+        "2025-10-06",
+        "2025-10-16"
+      ],
+      "keep_date_range": [
+        "2025-10-06",
+        "2025-10-15"
+      ],
+      "excluded_dates": [
+        "2025-10-13"
+      ],
+      "expected_weekdays": 7,
+      "expected_dates": [
+        "2025-10-06",
+        "2025-10-07",
+        "2025-10-08",
+        "2025-10-09",
+        "2025-10-10",
+        "2025-10-14",
+        "2025-10-15"
+      ],
+      "observed_dates": [
+        "2025-10-06",
+        "2025-10-07",
+        "2025-10-08",
+        "2025-10-09",
+        "2025-10-10",
+        "2025-10-14",
+        "2025-10-15"
+      ],
+      "missing_expected_dates": [],
+      "s3_files_found": 11,
+      "s3_missing_dates": [],
+      "s3_total_download_mb": 1304.4,
+      "raw_rows_total_all_routes": 30209231,
+      "pre_dedup_rows": 3407933,
+      "duplicates_dropped": 11326,
+      "elapsed_s": 137.9,
+      "s3_files": [
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-06_18:02:59.parquet",
+          "raw_rows": 2425869,
+          "kept_rows": 256537,
+          "mb": 102.2,
+          "elapsed_s": 14.4
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-07_18:03:06.parquet",
+          "raw_rows": 3039569,
+          "kept_rows": 486629,
+          "mb": 133.6,
+          "elapsed_s": 37.6
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-08_18:03:12.parquet",
+          "raw_rows": 3037913,
+          "kept_rows": 488974,
+          "mb": 133.6,
+          "elapsed_s": 70.2
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-09_18:03:19.parquet",
+          "raw_rows": 3041058,
+          "kept_rows": 490115,
+          "mb": 133.7,
+          "elapsed_s": 70.2
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-10_18:03:16.parquet",
+          "raw_rows": 3030925,
+          "kept_rows": 486022,
+          "mb": 133.2,
+          "elapsed_s": 55.4
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-11_18:02:57.parquet",
+          "raw_rows": 2511476,
+          "kept_rows": 226566,
+          "mb": 107.2,
+          "elapsed_s": 50.1
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-12_18:02:45.parquet",
+          "raw_rows": 1936060,
+          "kept_rows": 0,
+          "mb": 77.7,
+          "elapsed_s": 103.3
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-13_18:02:59.parquet",
+          "raw_rows": 2272414,
+          "kept_rows": 0,
+          "mb": 93.6,
+          "elapsed_s": 80.0
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-14_18:03:11.parquet",
+          "raw_rows": 2849891,
+          "kept_rows": 258300,
+          "mb": 123.1,
+          "elapsed_s": 25.9
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-15_18:03:07.parquet",
+          "raw_rows": 3019712,
+          "kept_rows": 485814,
+          "mb": 132.6,
+          "elapsed_s": 39.6
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2025-10-16_18:03:10.parquet",
+          "raw_rows": 3044344,
+          "kept_rows": 228976,
+          "mb": 133.9,
+          "elapsed_s": 37.3
+        }
+      ],
+      "post_dedup_rows": 3396607,
+      "remaining_dups_check": 0,
+      "ts_utc_min": 1759744810,
+      "ts_utc_max": 1760572796,
+      "ts_utc_min_iso": "2025-10-06T10:00:10+00:00",
+      "ts_utc_max_iso": "2025-10-15T23:59:56+00:00",
+      "hours_observed": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rows_per_date": {
+        "2025-10-06": 479712,
+        "2025-10-07": 487175,
+        "2025-10-08": 487652,
+        "2025-10-09": 488486,
+        "2025-10-10": 483420,
+        "2025-10-14": 482929,
+        "2025-10-15": 487233
+      },
+      "hourly_coverage_per_date": {
+        "2025-10-06": {
+          "rows": 479712,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24070,
+          "max_rows_in_hour": 42904,
+          "missing_hours": []
+        },
+        "2025-10-07": {
+          "rows": 487175,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 25095,
+          "max_rows_in_hour": 43674,
+          "missing_hours": []
+        },
+        "2025-10-08": {
+          "rows": 487652,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 25269,
+          "max_rows_in_hour": 43714,
+          "missing_hours": []
+        },
+        "2025-10-09": {
+          "rows": 488486,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 25100,
+          "max_rows_in_hour": 43864,
+          "missing_hours": []
+        },
+        "2025-10-10": {
+          "rows": 483420,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24708,
+          "max_rows_in_hour": 42779,
+          "missing_hours": []
+        },
+        "2025-10-14": {
+          "rows": 482929,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24871,
+          "max_rows_in_hour": 42805,
+          "missing_hours": []
+        },
+        "2025-10-15": {
+          "rows": 487233,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24796,
+          "max_rows_in_hour": 42954,
+          "missing_hours": []
+        }
+      },
+      "rows_per_hour": {
+        "6": 173909,
+        "7": 281916,
+        "8": 302694,
+        "9": 244525,
+        "10": 202469,
+        "11": 192522,
+        "12": 201008,
+        "13": 211443,
+        "14": 236182,
+        "15": 268561,
+        "16": 288771,
+        "17": 298445,
+        "18": 276158,
+        "19": 218004
+      },
+      "unique_routes_raw": 58,
+      "unique_routes_base": 55,
+      "unique_vehicles": 1227,
+      "unique_trips": 9205,
+      "direction_id_unique": [
+        0,
+        1
+      ],
+      "lat_range": [
+        40.607826,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "key_route_counts_raw": {
+        "B41": 205036,
+        "BX3": 68787,
+        "BX5": 54071,
+        "BX6": 66658,
+        "BX6+": 62517,
+        "BX11": 99573,
+        "BX12": 43851,
+        "BX12+": 117830,
+        "BX13": 61099,
+        "BX19": 122849,
+        "BX28": 74237,
+        "BX35": 78881,
+        "BX36": 143623,
+        "BX38": 49516,
+        "BX41": 48422,
+        "BX41+": 53329
+      },
+      "key_route_counts_base": {
+        "B41": 205036,
+        "BX11": 99573,
+        "BX12": 161681,
+        "BX13": 61099,
+        "BX19": 122849,
+        "BX28": 74237,
+        "BX3": 68787,
+        "BX35": 78881,
+        "BX36": 143623,
+        "BX38": 49516,
+        "BX41": 101751,
+        "BX5": 54071,
+        "BX6": 129175
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "notes": "Oct 2025 baseline; excluded 2025-10-13 (Columbus Day)."
+    },
+    "win_2026_oct": {
+      "window": "win_2026_oct",
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2026_oct.parquet",
+      "output_bytes": 34767529,
+      "output_mb": 34.77,
+      "compression_verified": "ZSTD",
+      "s3_date_range": [
+        "2026-10-05",
+        "2026-10-15"
+      ],
+      "keep_date_range": [
+        "2026-10-05",
+        "2026-10-14"
+      ],
+      "excluded_dates": [
+        "2026-10-12"
+      ],
+      "expected_weekdays": 7,
+      "expected_dates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "observed_dates": [
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2026-10-08",
+        "2026-10-09",
+        "2026-10-13",
+        "2026-10-14"
+      ],
+      "missing_expected_dates": [],
+      "s3_files_found": 11,
+      "s3_missing_dates": [],
+      "s3_total_download_mb": 1307.5,
+      "raw_rows_total_all_routes": 30321217,
+      "pre_dedup_rows": 3360748,
+      "duplicates_dropped": 11018,
+      "elapsed_s": 161.4,
+      "s3_files": [
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-05_18:03:38.parquet",
+          "raw_rows": 2440862,
+          "kept_rows": 258040,
+          "mb": 102.7,
+          "elapsed_s": 112.7
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-06_18:03:52.parquet",
+          "raw_rows": 3015258,
+          "kept_rows": 479324,
+          "mb": 132.1,
+          "elapsed_s": 82.3
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-07_18:03:47.parquet",
+          "raw_rows": 3027061,
+          "kept_rows": 478856,
+          "mb": 132.8,
+          "elapsed_s": 25.8
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-08_18:03:48.parquet",
+          "raw_rows": 3043023,
+          "kept_rows": 482270,
+          "mb": 133.5,
+          "elapsed_s": 56.6
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-09_18:03:39.parquet",
+          "raw_rows": 3035360,
+          "kept_rows": 482473,
+          "mb": 133.1,
+          "elapsed_s": 43.5
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-10_18:03:17.parquet",
+          "raw_rows": 2499732,
+          "kept_rows": 218077,
+          "mb": 106.4,
+          "elapsed_s": 20.7
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-11_18:03:14.parquet",
+          "raw_rows": 1978694,
+          "kept_rows": 0,
+          "mb": 79.7,
+          "elapsed_s": 31.4
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-12_18:03:41.parquet",
+          "raw_rows": 2304762,
+          "kept_rows": 0,
+          "mb": 95.3,
+          "elapsed_s": 67.9
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-13_18:04:05.parquet",
+          "raw_rows": 2888807,
+          "kept_rows": 257372,
+          "mb": 124.9,
+          "elapsed_s": 105.9
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-14_18:04:09.parquet",
+          "raw_rows": 3044059,
+          "kept_rows": 481933,
+          "mb": 133.6,
+          "elapsed_s": 50.4
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2026-10-15_18:04:01.parquet",
+          "raw_rows": 3043599,
+          "kept_rows": 222403,
+          "mb": 133.4,
+          "elapsed_s": 91.1
+        }
+      ],
+      "post_dedup_rows": 3349730,
+      "remaining_dups_check": 0,
+      "ts_utc_min": 1791194420,
+      "ts_utc_max": 1792022395,
+      "ts_utc_min_iso": "2026-10-05T10:00:20+00:00",
+      "ts_utc_max_iso": "2026-10-14T23:59:55+00:00",
+      "hours_observed": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rows_per_date": {
+        "2026-10-05": 479048,
+        "2026-10-06": 476059,
+        "2026-10-07": 475435,
+        "2026-10-08": 485691,
+        "2026-10-09": 474268,
+        "2026-10-13": 478019,
+        "2026-10-14": 481210
+      },
+      "hourly_coverage_per_date": {
+        "2026-10-05": {
+          "rows": 479048,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24073,
+          "max_rows_in_hour": 43403,
+          "missing_hours": []
+        },
+        "2026-10-06": {
+          "rows": 476059,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24365,
+          "max_rows_in_hour": 43210,
+          "missing_hours": []
+        },
+        "2026-10-07": {
+          "rows": 475435,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24440,
+          "max_rows_in_hour": 43004,
+          "missing_hours": []
+        },
+        "2026-10-08": {
+          "rows": 485691,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24792,
+          "max_rows_in_hour": 44117,
+          "missing_hours": []
+        },
+        "2026-10-09": {
+          "rows": 474268,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24931,
+          "max_rows_in_hour": 43544,
+          "missing_hours": []
+        },
+        "2026-10-13": {
+          "rows": 478019,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24143,
+          "max_rows_in_hour": 42988,
+          "missing_hours": []
+        },
+        "2026-10-14": {
+          "rows": 481210,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24374,
+          "max_rows_in_hour": 43397,
+          "missing_hours": []
+        }
+      },
+      "rows_per_hour": {
+        "6": 171118,
+        "7": 279212,
+        "8": 303663,
+        "9": 248307,
+        "10": 200141,
+        "11": 191126,
+        "12": 199671,
+        "13": 209598,
+        "14": 230489,
+        "15": 259390,
+        "16": 278299,
+        "17": 291590,
+        "18": 270528,
+        "19": 216598
+      },
+      "unique_routes_raw": 58,
+      "unique_routes_base": 55,
+      "unique_vehicles": 1190,
+      "unique_trips": 9195,
+      "direction_id_unique": [
+        0,
+        1
+      ],
+      "lat_range": [
+        40.607056,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "key_route_counts_raw": {
+        "B41": 210106,
+        "BX3": 71187,
+        "BX5": 54040,
+        "BX6": 65480,
+        "BX6+": 60724,
+        "BX11": 94890,
+        "BX12": 43904,
+        "BX12+": 116535,
+        "BX13": 60473,
+        "BX19": 117172,
+        "BX28": 72177,
+        "BX35": 73133,
+        "BX36": 142988,
+        "BX38": 48919,
+        "BX41": 45597,
+        "BX41+": 50568
+      },
+      "key_route_counts_base": {
+        "B41": 210106,
+        "BX11": 94890,
+        "BX12": 160439,
+        "BX13": 60473,
+        "BX19": 117172,
+        "BX28": 72177,
+        "BX3": 71187,
+        "BX35": 73133,
+        "BX36": 142988,
+        "BX38": 48919,
+        "BX41": 96165,
+        "BX5": 54040,
+        "BX6": 126204
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "notes": "Oct 2026 window; excluded 2026-10-12 (Columbus Day)."
+    },
+    "win_2024_nov": {
+      "window": "win_2024_nov",
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2024_nov.parquet",
+      "output_bytes": 34351913,
+      "output_mb": 34.35,
+      "compression_verified": "ZSTD",
+      "s3_date_range": [
+        "2024-11-04",
+        "2024-11-15"
+      ],
+      "keep_date_range": [
+        "2024-11-04",
+        "2024-11-13"
+      ],
+      "excluded_dates": [
+        "2024-11-11"
+      ],
+      "expected_weekdays": 7,
+      "expected_dates": [
+        "2024-11-04",
+        "2024-11-05",
+        "2024-11-06",
+        "2024-11-07",
+        "2024-11-08",
+        "2024-11-12",
+        "2024-11-13"
+      ],
+      "observed_dates": [
+        "2024-11-04",
+        "2024-11-05",
+        "2024-11-06",
+        "2024-11-07",
+        "2024-11-08",
+        "2024-11-12",
+        "2024-11-13"
+      ],
+      "missing_expected_dates": [],
+      "s3_files_found": 12,
+      "s3_missing_dates": [],
+      "s3_total_download_mb": 1364.2,
+      "raw_rows_total_all_routes": 32097946,
+      "pre_dedup_rows": 3315950,
+      "duplicates_dropped": 11730,
+      "elapsed_s": 156.4,
+      "s3_files": [
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-04_13:43:05.parquet",
+          "raw_rows": 1908664,
+          "kept_rows": 88025,
+          "mb": 75.7,
+          "elapsed_s": 120.1
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-05_13:43:23.parquet",
+          "raw_rows": 2934426,
+          "kept_rows": 472094,
+          "mb": 126.6,
+          "elapsed_s": 18.1
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-06_13:43:29.parquet",
+          "raw_rows": 2895242,
+          "kept_rows": 470906,
+          "mb": 124.1,
+          "elapsed_s": 122.5
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-07_13:43:41.parquet",
+          "raw_rows": 2940897,
+          "kept_rows": 475563,
+          "mb": 127.2,
+          "elapsed_s": 132.8
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-08_13:43:18.parquet",
+          "raw_rows": 2965843,
+          "kept_rows": 476414,
+          "mb": 128.3,
+          "elapsed_s": 66.2
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-09_13:43:02.parquet",
+          "raw_rows": 2625751,
+          "kept_rows": 378101,
+          "mb": 111.7,
+          "elapsed_s": 32.0
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-10_13:43:05.parquet",
+          "raw_rows": 1981098,
+          "kept_rows": 0,
+          "mb": 79.5,
+          "elapsed_s": 65.1
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-11_13:43:07.parquet",
+          "raw_rows": 2066595,
+          "kept_rows": 0,
+          "mb": 82.8,
+          "elapsed_s": 70.1
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-12_13:43:21.parquet",
+          "raw_rows": 2880804,
+          "kept_rows": 94101,
+          "mb": 123.4,
+          "elapsed_s": 80.3
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-13_13:43:39.parquet",
+          "raw_rows": 2964517,
+          "kept_rows": 477446,
+          "mb": 128.3,
+          "elapsed_s": 54.0
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-14_13:43:40.parquet",
+          "raw_rows": 2970864,
+          "kept_rows": 383300,
+          "mb": 128.5,
+          "elapsed_s": 43.3
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2024-11-15_13:43:39.parquet",
+          "raw_rows": 2963245,
+          "kept_rows": 0,
+          "mb": 128.1,
+          "elapsed_s": 23.7
+        }
+      ],
+      "post_dedup_rows": 3304220,
+      "remaining_dups_check": 0,
+      "ts_utc_min": 1730718000,
+      "ts_utc_max": 1731545995,
+      "ts_utc_min_iso": "2024-11-04T11:00:00+00:00",
+      "ts_utc_max_iso": "2024-11-14T00:59:55+00:00",
+      "hours_observed": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rows_per_date": {
+        "2024-11-04": 466561,
+        "2024-11-05": 468385,
+        "2024-11-06": 472327,
+        "2024-11-07": 476229,
+        "2024-11-08": 469185,
+        "2024-11-12": 477097,
+        "2024-11-13": 474436
+      },
+      "hourly_coverage_per_date": {
+        "2024-11-04": {
+          "rows": 466561,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 23136,
+          "max_rows_in_hour": 41542,
+          "missing_hours": []
+        },
+        "2024-11-05": {
+          "rows": 468385,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24541,
+          "max_rows_in_hour": 41188,
+          "missing_hours": []
+        },
+        "2024-11-06": {
+          "rows": 472327,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24318,
+          "max_rows_in_hour": 42356,
+          "missing_hours": []
+        },
+        "2024-11-07": {
+          "rows": 476229,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24601,
+          "max_rows_in_hour": 43573,
+          "missing_hours": []
+        },
+        "2024-11-08": {
+          "rows": 469185,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24198,
+          "max_rows_in_hour": 42341,
+          "missing_hours": []
+        },
+        "2024-11-12": {
+          "rows": 477097,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24946,
+          "max_rows_in_hour": 42920,
+          "missing_hours": []
+        },
+        "2024-11-13": {
+          "rows": 474436,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24455,
+          "max_rows_in_hour": 42402,
+          "missing_hours": []
+        }
+      },
+      "rows_per_hour": {
+        "6": 170195,
+        "7": 273007,
+        "8": 295907,
+        "9": 242018,
+        "10": 197980,
+        "11": 190515,
+        "12": 196243,
+        "13": 206502,
+        "14": 227112,
+        "15": 256816,
+        "16": 278842,
+        "17": 288891,
+        "18": 267683,
+        "19": 212509
+      },
+      "unique_routes_raw": 59,
+      "unique_routes_base": 56,
+      "unique_vehicles": 1165,
+      "unique_trips": 17477,
+      "direction_id_unique": [
+        0,
+        1
+      ],
+      "lat_range": [
+        40.607128,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "key_route_counts_raw": {
+        "B41": 209191,
+        "BX3": 68406,
+        "BX5": 54353,
+        "BX6": 64385,
+        "BX6+": 59607,
+        "BX11": 97721,
+        "BX12": 43262,
+        "BX12+": 112773,
+        "BX13": 58783,
+        "BX19": 112754,
+        "BX28": 65492,
+        "BX35": 75798,
+        "BX36": 146022,
+        "BX38": 47854,
+        "BX41": 46504,
+        "BX41+": 50314
+      },
+      "key_route_counts_base": {
+        "B41": 209191,
+        "BX11": 97721,
+        "BX12": 156035,
+        "BX13": 58783,
+        "BX19": 112754,
+        "BX28": 65492,
+        "BX3": 68406,
+        "BX35": 75798,
+        "BX36": 146022,
+        "BX38": 47854,
+        "BX41": 96818,
+        "BX5": 54353,
+        "BX6": 123992
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "notes": "Nov 2024 window; excluded 2024-11-11 (Veterans Day). 2024 files roll at ~13:43 UTC. Note: 2024-11-05 was US Election Day (retained per spec)."
+    },
+    "win_2023_may": {
+      "window": "win_2023_may",
+      "output_path": "/home/antigravity/bronx-bus-upgrades/data/pings/win_2023_may.parquet",
+      "output_bytes": 39034774,
+      "output_mb": 39.03,
+      "compression_verified": "ZSTD",
+      "s3_date_range": [
+        "2023-05-08",
+        "2023-05-19"
+      ],
+      "keep_date_range": [
+        "2023-05-08",
+        "2023-05-17"
+      ],
+      "excluded_dates": [],
+      "expected_weekdays": 8,
+      "expected_dates": [
+        "2023-05-08",
+        "2023-05-09",
+        "2023-05-10",
+        "2023-05-11",
+        "2023-05-12",
+        "2023-05-15",
+        "2023-05-16",
+        "2023-05-17"
+      ],
+      "observed_dates": [
+        "2023-05-08",
+        "2023-05-09",
+        "2023-05-10",
+        "2023-05-11",
+        "2023-05-12",
+        "2023-05-15",
+        "2023-05-16",
+        "2023-05-17"
+      ],
+      "missing_expected_dates": [],
+      "s3_files_found": 12,
+      "s3_missing_dates": [],
+      "s3_total_download_mb": 1354.16,
+      "raw_rows_total_all_routes": 31846067,
+      "pre_dedup_rows": 3779918,
+      "duplicates_dropped": 9794,
+      "elapsed_s": 111.01,
+      "s3_files": [
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-08_13:42:34.parquet",
+          "bytes": 83606122,
+          "raw_rows": 2070930,
+          "kept_rows": 128682,
+          "ts_min_utc": "2023-05-07T13:38:21+00:00",
+          "ts_max_utc": "2023-05-08T13:39:48+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 51.75
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-09_13:42:56.parquet",
+          "bytes": 122637625,
+          "raw_rows": 2851459,
+          "kept_rows": 461467,
+          "ts_min_utc": "2023-05-08T13:38:28+00:00",
+          "ts_max_utc": "2023-05-09T13:39:26+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 50.13
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-10_13:42:57.parquet",
+          "bytes": 125695785,
+          "raw_rows": 2911692,
+          "kept_rows": 470705,
+          "ts_min_utc": "2023-05-09T13:39:26+00:00",
+          "ts_max_utc": "2023-05-10T13:39:50+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 62.69
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-11_13:42:53.parquet",
+          "bytes": 125886155,
+          "raw_rows": 2920717,
+          "kept_rows": 477594,
+          "ts_min_utc": "2023-05-10T13:38:15+00:00",
+          "ts_max_utc": "2023-05-11T13:39:31+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 71.15
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-12_13:42:52.parquet",
+          "bytes": 125524473,
+          "raw_rows": 2910240,
+          "kept_rows": 473378,
+          "ts_min_utc": "2023-05-11T13:40:20+00:00",
+          "ts_max_utc": "2023-05-12T13:39:50+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 86.22
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-13_13:42:38.parquet",
+          "bytes": 103767234,
+          "raw_rows": 2462559,
+          "kept_rows": 338462,
+          "ts_min_utc": "2023-05-12T13:39:23+00:00",
+          "ts_max_utc": "2023-05-13T13:39:50+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 27.82
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-14_13:42:42.parquet",
+          "bytes": 76390785,
+          "raw_rows": 1913220,
+          "kept_rows": 0,
+          "ts_min_utc": "2023-05-13T13:40:05+00:00",
+          "ts_max_utc": "2023-05-14T13:39:31+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 37.96
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-15_13:42:54.parquet",
+          "bytes": 85479524,
+          "raw_rows": 2112793,
+          "kept_rows": 131057,
+          "ts_min_utc": "2023-05-14T13:40:08+00:00",
+          "ts_max_utc": "2023-05-15T13:39:41+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 18.92
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-16_13:43:02.parquet",
+          "bytes": 126152620,
+          "raw_rows": 2922853,
+          "kept_rows": 479061,
+          "ts_min_utc": "2023-05-15T13:38:05+00:00",
+          "ts_max_utc": "2023-05-16T13:39:37+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 37.68
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-17_13:42:58.parquet",
+          "bytes": 126780161,
+          "raw_rows": 2932982,
+          "kept_rows": 476530,
+          "ts_min_utc": "2023-05-16T13:40:13+00:00",
+          "ts_max_utc": "2023-05-17T13:39:40+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 21.29
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-18_13:43:04.parquet",
+          "bytes": 126800942,
+          "raw_rows": 2934247,
+          "kept_rows": 342982,
+          "ts_min_utc": "2023-05-17T13:38:58+00:00",
+          "ts_max_utc": "2023-05-18T13:39:38+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 34.32
+        },
+        {
+          "key": "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_2023-05-19_13:42:59.parquet",
+          "bytes": 125442558,
+          "raw_rows": 2902375,
+          "kept_rows": 0,
+          "ts_min_utc": "2023-05-18T13:38:21+00:00",
+          "ts_max_utc": "2023-05-19T13:39:35+00:00",
+          "present_cols": [
+            "vehicle.trip.trip_id",
+            "vehicle.trip.route_id",
+            "vehicle.trip.direction_id",
+            "vehicle.position.latitude",
+            "vehicle.position.longitude",
+            "vehicle.timestamp",
+            "vehicle.stop_id",
+            "vehicle.vehicle.id"
+          ],
+          "missing_cols": [],
+          "elapsed_s": 30.93
+        }
+      ],
+      "post_dedup_rows": 3770124,
+      "remaining_dups_check": 0,
+      "ts_utc_min": 1683540004,
+      "ts_utc_max": 1684367968,
+      "ts_utc_min_iso": "2023-05-08T10:00:04+00:00",
+      "ts_utc_max_iso": "2023-05-17T23:59:28+00:00",
+      "hours_observed": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "rows_per_date": {
+        "2023-05-08": 458572,
+        "2023-05-09": 467153,
+        "2023-05-10": 477425,
+        "2023-05-11": 474184,
+        "2023-05-12": 466707,
+        "2023-05-15": 475730,
+        "2023-05-16": 476885,
+        "2023-05-17": 473468
+      },
+      "hourly_coverage_per_date": {
+        "2023-05-08": {
+          "rows": 458572,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24272,
+          "max_rows_in_hour": 41313,
+          "missing_hours": []
+        },
+        "2023-05-09": {
+          "rows": 467153,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24267,
+          "max_rows_in_hour": 42543,
+          "missing_hours": []
+        },
+        "2023-05-10": {
+          "rows": 477425,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 25120,
+          "max_rows_in_hour": 43080,
+          "missing_hours": []
+        },
+        "2023-05-11": {
+          "rows": 474184,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24884,
+          "max_rows_in_hour": 42452,
+          "missing_hours": []
+        },
+        "2023-05-12": {
+          "rows": 466707,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24048,
+          "max_rows_in_hour": 41766,
+          "missing_hours": []
+        },
+        "2023-05-15": {
+          "rows": 475730,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24417,
+          "max_rows_in_hour": 42519,
+          "missing_hours": []
+        },
+        "2023-05-16": {
+          "rows": 476885,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 25267,
+          "max_rows_in_hour": 43261,
+          "missing_hours": []
+        },
+        "2023-05-17": {
+          "rows": 473468,
+          "hours_present": 14,
+          "min_hour": 6,
+          "max_hour": 19,
+          "min_rows_in_hour": 24566,
+          "max_rows_in_hour": 42825,
+          "missing_hours": []
+        }
+      },
+      "rows_per_hour": {
+        "6": 196841,
+        "7": 317392,
+        "8": 339759,
+        "9": 276438,
+        "10": 223148,
+        "11": 218545,
+        "12": 222732,
+        "13": 234546,
+        "14": 256804,
+        "15": 293970,
+        "16": 316545,
+        "17": 329933,
+        "18": 304234,
+        "19": 239237
+      },
+      "unique_routes_raw": 58,
+      "unique_routes_base": 55,
+      "unique_vehicles": 1199,
+      "unique_trips": 9174,
+      "direction_id_unique": [
+        0,
+        1
+      ],
+      "lat_range": [
+        40.607128,
+        40.93372
+      ],
+      "lon_range": [
+        -74.014885,
+        -73.783409
+      ],
+      "key_route_counts_raw": {
+        "B41": 225072,
+        "BX3": 78785,
+        "BX5": 61916,
+        "BX6": 73011,
+        "BX6+": 66465,
+        "BX11": 110022,
+        "BX12": 47740,
+        "BX12+": 125174,
+        "BX13": 70545,
+        "BX19": 132443,
+        "BX28": 74287,
+        "BX35": 87442,
+        "BX36": 162069,
+        "BX38": 56466,
+        "BX41": 52195,
+        "BX41+": 58184
+      },
+      "key_route_counts_base": {
+        "B41": 225072,
+        "BX11": 110022,
+        "BX12": 172914,
+        "BX13": 70545,
+        "BX19": 132443,
+        "BX28": 74287,
+        "BX3": 78785,
+        "BX35": 87442,
+        "BX36": 162069,
+        "BX38": 56466,
+        "BX41": 110379,
+        "BX5": 61916,
+        "BX6": 139476
+      },
+      "null_counts": {
+        "ts_utc": 0,
+        "local_date": 0,
+        "local_hour": 0,
+        "route_id_raw": 0,
+        "route_id_base": 0,
+        "trip_id": 0,
+        "direction_id": 0,
+        "vehicle_id": 0,
+        "lat": 0,
+        "lon": 0,
+        "stop_id": 0
+      },
+      "notes": "May 2023 window (May 8-17, 2023). 2023 files roll at ~13:42 UTC."
+    }
+  }
+}

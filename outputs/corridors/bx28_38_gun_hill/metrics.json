@@ -1,0 +1,422 @@
+{
+  "slug": "bx28_38_gun_hill",
+  "order": 4,
+  "tier": "A",
+  "borough": "Bronx",
+  "corridor_short": "Gun Hill Road",
+  "corridor_title": "East Gun Hill Road",
+  "treatment_class": "Mixed (Center / Offset / Curb)",
+  "treatment_short": "mixed bus lanes",
+  "treatment_month_year": "October 2023",
+  "launch_date": "2023-10-31",
+  "lane_style": "center",
+  "routes": [
+    "BX28",
+    "BX38"
+  ],
+  "route_display": "Bx28/38",
+  "direction_mode": "both",
+  "direction_label": "both directions",
+  "start_name": "Bainbridge Ave",
+  "end_name": "Eastchester Rd",
+  "threshold_min": 25,
+  "length_ft": 11004.64,
+  "length_mi": 2.0842,
+  "s0_offset_ft": 1200.0,
+  "hours_label": "weekdays 6 a.m.\u20138 p.m.",
+  "yoy_label": "Nov. 4\u201313, 2024, against May 8\u201317, 2023 (pre-lanes).",
+  "marey_before_label": "MAY 2023",
+  "marey_after_label": "NOVEMBER 2024",
+  "marey_before_dates": "May 8\u201317, 2023",
+  "marey_after_dates": "Nov. 4\u201313, 2024",
+  "bracket_text": "Center, offset & curb lanes + ACE (Oct. 2023\u2013Sept. 2024)",
+  "note": "Mixed center-running, offset & curbside lanes completed Oct. 31, 2023; ACE activated Sept. 16, 2024.",
+  "pct_faster": -0.1431,
+  "travel_time_change_pct": 0.1438,
+  "pct_over_threshold_change_pp": 0.2886,
+  "marey_pct_faster": -0.1431,
+  "marey_travel_time_change_pct": 0.1438,
+  "marey_pct_over_threshold_change_pp": 0.2886,
+  "yoy_pre": {
+    "window": "win_2023_may",
+    "n_days": 8,
+    "max_gap_s_used": 240,
+    "n_trips": 1884,
+    "harmonic_mph": 5.7285,
+    "mean_travel_min": 21.8299,
+    "median_travel_min": 21.1453,
+    "p90_travel_min": 26.645,
+    "p99_travel_min": 38.1576,
+    "pct_over_threshold": 17.9936,
+    "n_over_threshold": 339,
+    "by_direction": {
+      "fwd": {
+        "n_trips": 928,
+        "harmonic_mph": 5.7528,
+        "mean_travel_min": 21.7376,
+        "median_travel_min": 20.9495,
+        "p90_travel_min": 26.7622,
+        "p99_travel_min": 37.9836,
+        "pct_over_threshold": 18.6422,
+        "n_over_threshold": 173
+      },
+      "rev": {
+        "n_trips": 956,
+        "harmonic_mph": 5.7051,
+        "mean_travel_min": 21.9195,
+        "median_travel_min": 21.3172,
+        "p90_travel_min": 26.6126,
+        "p99_travel_min": 38.879,
+        "pct_over_threshold": 17.364,
+        "n_over_threshold": 166
+      }
+    },
+    "by_period": {
+      "AM 7-9": {
+        "n_trips": 459,
+        "harmonic_mph": 5.8745,
+        "mean_travel_min": 21.2875,
+        "median_travel_min": 20.51,
+        "p90_travel_min": 25.4281,
+        "p99_travel_min": 40.2872,
+        "pct_over_threshold": 12.2004,
+        "n_over_threshold": 56
+      },
+      "Midday 10-15": {
+        "n_trips": 810,
+        "harmonic_mph": 5.7968,
+        "mean_travel_min": 21.5726,
+        "median_travel_min": 21.214,
+        "p90_travel_min": 25.9645,
+        "p99_travel_min": 30.9497,
+        "pct_over_threshold": 15.1852,
+        "n_over_threshold": 123
+      },
+      "PM 16-19": {
+        "n_trips": 485,
+        "harmonic_mph": 5.2646,
+        "mean_travel_min": 23.7536,
+        "median_travel_min": 22.8923,
+        "p90_travel_min": 29.5655,
+        "p99_travel_min": 40.7696,
+        "pct_over_threshold": 32.7835,
+        "n_over_threshold": 159
+      },
+      "Early 6": {
+        "n_trips": 130,
+        "harmonic_mph": 6.8819,
+        "mean_travel_min": 18.1712,
+        "median_travel_min": 18.2605,
+        "p90_travel_min": 20.7072,
+        "p99_travel_min": 22.6462,
+        "pct_over_threshold": 0.7692,
+        "n_over_threshold": 1
+      }
+    }
+  },
+  "yoy_post": {
+    "window": "win_2024_nov",
+    "n_days": 7,
+    "max_gap_s_used": 240,
+    "n_trips": 1630,
+    "harmonic_mph": 5.7203,
+    "mean_travel_min": 21.8613,
+    "median_travel_min": 20.9505,
+    "p90_travel_min": 27.714,
+    "p99_travel_min": 37.8821,
+    "pct_over_threshold": 18.2822,
+    "n_over_threshold": 298,
+    "by_direction": {
+      "fwd": {
+        "n_trips": 804,
+        "harmonic_mph": 5.8954,
+        "mean_travel_min": 21.2119,
+        "median_travel_min": 20.7674,
+        "p90_travel_min": 25.3161,
+        "p99_travel_min": 35.2174,
+        "pct_over_threshold": 11.8159,
+        "n_over_threshold": 95
+      },
+      "rev": {
+        "n_trips": 826,
+        "harmonic_mph": 5.5595,
+        "mean_travel_min": 22.4933,
+        "median_travel_min": 21.2653,
+        "p90_travel_min": 29.9108,
+        "p99_travel_min": 39.3877,
+        "pct_over_threshold": 24.5763,
+        "n_over_threshold": 203
+      }
+    },
+    "by_period": {
+      "AM 7-9": {
+        "n_trips": 395,
+        "harmonic_mph": 5.5264,
+        "mean_travel_min": 22.6284,
+        "median_travel_min": 20.9505,
+        "p90_travel_min": 31.7119,
+        "p99_travel_min": 40.6622,
+        "pct_over_threshold": 23.2911,
+        "n_over_threshold": 92
+      },
+      "Midday 10-15": {
+        "n_trips": 673,
+        "harmonic_mph": 5.9211,
+        "mean_travel_min": 21.1198,
+        "median_travel_min": 20.5566,
+        "p90_travel_min": 25.4209,
+        "p99_travel_min": 34.6548,
+        "pct_over_threshold": 12.63,
+        "n_over_threshold": 85
+      },
+      "PM 16-19": {
+        "n_trips": 445,
+        "harmonic_mph": 5.5055,
+        "mean_travel_min": 22.7141,
+        "median_travel_min": 22.3987,
+        "p90_travel_min": 28.8499,
+        "p99_travel_min": 36.8328,
+        "pct_over_threshold": 24.4944,
+        "n_over_threshold": 109
+      },
+      "Early 6": {
+        "n_trips": 117,
+        "harmonic_mph": 6.1624,
+        "mean_travel_min": 20.2929,
+        "median_travel_min": 19.6081,
+        "p90_travel_min": 25.374,
+        "p99_travel_min": 32.2452,
+        "pct_over_threshold": 10.2564,
+        "n_over_threshold": 12
+      }
+    }
+  },
+  "marey_pre": {
+    "window": "win_2023_may",
+    "n_days": 8,
+    "max_gap_s_used": 240,
+    "n_trips": 1884,
+    "harmonic_mph": 5.7285,
+    "mean_travel_min": 21.8299,
+    "median_travel_min": 21.1453,
+    "p90_travel_min": 26.645,
+    "p99_travel_min": 38.1576,
+    "pct_over_threshold": 17.9936,
+    "n_over_threshold": 339,
+    "by_direction": {
+      "fwd": {
+        "n_trips": 928,
+        "harmonic_mph": 5.7528,
+        "mean_travel_min": 21.7376,
+        "median_travel_min": 20.9495,
+        "p90_travel_min": 26.7622,
+        "p99_travel_min": 37.9836,
+        "pct_over_threshold": 18.6422,
+        "n_over_threshold": 173
+      },
+      "rev": {
+        "n_trips": 956,
+        "harmonic_mph": 5.7051,
+        "mean_travel_min": 21.9195,
+        "median_travel_min": 21.3172,
+        "p90_travel_min": 26.6126,
+        "p99_travel_min": 38.879,
+        "pct_over_threshold": 17.364,
+        "n_over_threshold": 166
+      }
+    },
+    "by_period": {
+      "AM 7-9": {
+        "n_trips": 459,
+        "harmonic_mph": 5.8745,
+        "mean_travel_min": 21.2875,
+        "median_travel_min": 20.51,
+        "p90_travel_min": 25.4281,
+        "p99_travel_min": 40.2872,
+        "pct_over_threshold": 12.2004,
+        "n_over_threshold": 56
+      },
+      "Midday 10-15": {
+        "n_trips": 810,
+        "harmonic_mph": 5.7968,
+        "mean_travel_min": 21.5726,
+        "median_travel_min": 21.214,
+        "p90_travel_min": 25.9645,
+        "p99_travel_min": 30.9497,
+        "pct_over_threshold": 15.1852,
+        "n_over_threshold": 123
+      },
+      "PM 16-19": {
+        "n_trips": 485,
+        "harmonic_mph": 5.2646,
+        "mean_travel_min": 23.7536,
+        "median_travel_min": 22.8923,
+        "p90_travel_min": 29.5655,
+        "p99_travel_min": 40.7696,
+        "pct_over_threshold": 32.7835,
+        "n_over_threshold": 159
+      },
+      "Early 6": {
+        "n_trips": 130,
+        "harmonic_mph": 6.8819,
+        "mean_travel_min": 18.1712,
+        "median_travel_min": 18.2605,
+        "p90_travel_min": 20.7072,
+        "p99_travel_min": 22.6462,
+        "pct_over_threshold": 0.7692,
+        "n_over_threshold": 1
+      }
+    }
+  },
+  "marey_post": {
+    "window": "win_2024_nov",
+    "n_days": 7,
+    "max_gap_s_used": 240,
+    "n_trips": 1630,
+    "harmonic_mph": 5.7203,
+    "mean_travel_min": 21.8613,
+    "median_travel_min": 20.9505,
+    "p90_travel_min": 27.714,
+    "p99_travel_min": 37.8821,
+    "pct_over_threshold": 18.2822,
+    "n_over_threshold": 298,
+    "by_direction": {
+      "fwd": {
+        "n_trips": 804,
+        "harmonic_mph": 5.8954,
+        "mean_travel_min": 21.2119,
+        "median_travel_min": 20.7674,
+        "p90_travel_min": 25.3161,
+        "p99_travel_min": 35.2174,
+        "pct_over_threshold": 11.8159,
+        "n_over_threshold": 95
+      },
+      "rev": {
+        "n_trips": 826,
+        "harmonic_mph": 5.5595,
+        "mean_travel_min": 22.4933,
+        "median_travel_min": 21.2653,
+        "p90_travel_min": 29.9108,
+        "p99_travel_min": 39.3877,
+        "pct_over_threshold": 24.5763,
+        "n_over_threshold": 203
+      }
+    },
+    "by_period": {
+      "AM 7-9": {
+        "n_trips": 395,
+        "harmonic_mph": 5.5264,
+        "mean_travel_min": 22.6284,
+        "median_travel_min": 20.9505,
+        "p90_travel_min": 31.7119,
+        "p99_travel_min": 40.6622,
+        "pct_over_threshold": 23.2911,
+        "n_over_threshold": 92
+      },
+      "Midday 10-15": {
+        "n_trips": 673,
+        "harmonic_mph": 5.9211,
+        "mean_travel_min": 21.1198,
+        "median_travel_min": 20.5566,
+        "p90_travel_min": 25.4209,
+        "p99_travel_min": 34.6548,
+        "pct_over_threshold": 12.63,
+        "n_over_threshold": 85
+      },
+      "PM 16-19": {
+        "n_trips": 445,
+        "harmonic_mph": 5.5055,
+        "mean_travel_min": 22.7141,
+        "median_travel_min": 22.3987,
+        "p90_travel_min": 28.8499,
+        "p99_travel_min": 36.8328,
+        "pct_over_threshold": 24.4944,
+        "n_over_threshold": 109
+      },
+      "Early 6": {
+        "n_trips": 117,
+        "harmonic_mph": 6.1624,
+        "mean_travel_min": 20.2929,
+        "median_travel_min": 19.6081,
+        "p90_travel_min": 25.374,
+        "p99_travel_min": 32.2452,
+        "pct_over_threshold": 10.2564,
+        "n_over_threshold": 12
+      }
+    }
+  },
+  "directional_comparison": {
+    "fwd": {
+      "pre_n": 928,
+      "post_n": 804,
+      "pre_mph": 5.7528,
+      "post_mph": 5.8954,
+      "pct_faster": 2.4788,
+      "pre_pct_over": 18.6422,
+      "post_pct_over": 11.8159
+    },
+    "rev": {
+      "pre_n": 956,
+      "post_n": 826,
+      "pre_mph": 5.7051,
+      "post_mph": 5.5595,
+      "pct_faster": -2.5521,
+      "pre_pct_over": 17.364,
+      "post_pct_over": 24.5763
+    }
+  },
+  "period_comparison": {
+    "AM 7-9": {
+      "pre_n": 459,
+      "post_n": 395,
+      "pre_mph": 5.8745,
+      "post_mph": 5.5264,
+      "pct_faster": -5.9256,
+      "pre_pct_over": 12.2004,
+      "post_pct_over": 23.2911
+    },
+    "Midday 10-15": {
+      "pre_n": 810,
+      "post_n": 673,
+      "pre_mph": 5.7968,
+      "post_mph": 5.9211,
+      "pct_faster": 2.1443,
+      "pre_pct_over": 15.1852,
+      "post_pct_over": 12.63
+    },
+    "PM 16-19": {
+      "pre_n": 485,
+      "post_n": 445,
+      "pre_mph": 5.2646,
+      "post_mph": 5.5055,
+      "pct_faster": 4.5758,
+      "pre_pct_over": 32.7835,
+      "post_pct_over": 24.4944
+    },
+    "Early 6": {
+      "pre_n": 130,
+      "post_n": 117,
+      "pre_mph": 6.8819,
+      "post_mph": 6.1624,
+      "pct_faster": -10.455,
+      "pre_pct_over": 0.7692,
+      "post_pct_over": 10.2564
+    }
+  },
+  "parameters": {
+    "max_perp_dist_ft": 250.0,
+    "upstream_buf_ft": 1200.0,
+    "downstream_buf_ft": 1200.0,
+    "run_split_gap_s": 1500.0,
+    "backtrack_tol_ft": 250.0,
+    "min_start_frac": 0.08,
+    "min_end_frac": 0.92,
+    "internal_buf_ft": 200.0,
+    "default_max_gap_s": 240.0,
+    "fallback_max_gap_s": 300.0,
+    "min_trips_before_fallback": 150,
+    "max_speed_mph": 35.0,
+    "max_duration_min": 45.0,
+    "sample_seed": 42
+  }
+}
