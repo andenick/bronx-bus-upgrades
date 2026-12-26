@@ -2118,6 +2118,21 @@ h1 {
   user-select: none;
 }
 
+.data-table .sort-heading {
+  font: inherit;
+  color: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+.data-table .sort-heading:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 .data-table th:hover {
   color: var(--ink);
 }

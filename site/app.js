@@ -1391,6 +1391,8 @@
   function updateSortHeaders(tableId, sortCol, sortDir) {
     document.querySelectorAll(`#${tableId} thead th[data-sort-col]`).forEach((th) => {
       const col = th.getAttribute("data-sort-col");
+      if (col === sortCol) th.setAttribute("aria-sort", sortDir === "desc" ? "descending" : "ascending");
+      else th.removeAttribute("aria-sort");
       th.classList.toggle("is-sorted", col === sortCol);
       th.classList.toggle("desc", col === sortCol && sortDir === "desc");
     });
@@ -1512,6 +1514,11 @@
   function initTables() {
     const bindSort = (tableId, tableState, renderFn) => {
       document.querySelectorAll(`#${tableId} thead th[data-sort-col]`).forEach((th) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "sort-heading";
+        button.textContent = th.textContent;
+        th.replaceChildren(button);
         th.addEventListener("click", () => {
           const col = th.getAttribute("data-sort-col");
           if (tableState.sortCol === col) {
@@ -1666,7 +1673,18 @@
     document.addEventListener("keydown", (e) => {
       const lb = document.getElementById("lightbox");
       if (!lb || lb.hidden) return;
-      if (e.key === "Escape") closeLightbox();
+      if (e.key === "Tab") {
+        const controls = lb.querySelectorAll("button:not(:disabled), a[href]");
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      } else if (e.key === "Escape") closeLightbox();
       else if (e.key === "ArrowLeft") stepLightbox(-1);
       else if (e.key === "ArrowRight") stepLightbox(1);
     });

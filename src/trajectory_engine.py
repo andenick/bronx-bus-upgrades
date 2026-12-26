@@ -299,6 +299,41 @@ def build_trajectory_points(
     return pts
 
 
+def load_target_pings(parquet_path: Path, target_routes: set[str]) -> pd.DataFrame:
+    """Normalize distinct labels, then materialize only matching rows in pandas.
+
+    Read in bounded batches. Keep source order, including interleaved routes and
+    prefixes, because deduplication later retains the first ping at a timestamp.
+    """
+    import pyarrow as pa
+    import pyarrow.compute as pc
+    import pyarrow.parquet as pq
+
+    parts = []
+    with pq.ParquetFile(parquet_path) as source:
+        names = source.schema_arrow.names
+        col = next((n for n in ("route_id_base", "route_id", "route") if n in names), None)
+        if not col:
+            raise ValueError(f"Ping parquet missing route column. Found: {names}")
+        typ = source.schema_arrow.field(col).type
+        if not (pa.types.is_string(typ) or pa.types.is_large_string(typ)):
+            df = source.read().to_pandas()
+            df["_route_norm"] = normalize_route_base(df[col])
+            return df[df["_route_norm"].isin(target_routes)].copy()
+        for batch in source.iter_batches(batch_size=131072):
+            labels = batch.column(col)
+            distinct = pc.unique(labels).drop_null()
+            norm = normalize_route_base(pd.Series(distinct.to_pylist(), dtype=object))
+            keep = distinct.filter(pa.array(norm.isin(target_routes)))
+            if len(keep):
+                parts.append(batch.filter(pc.is_in(labels, value_set=keep)))
+    if not parts:
+        return pd.DataFrame()
+    df = pa.Table.from_batches(parts).to_pandas()
+    df["_route_norm"] = normalize_route_base(df[col])
+    return df
+
+
 def extract_runs_from_window(
     parquet_path: Path,
     corridor: dict[str, Any],
@@ -311,22 +346,8 @@ def extract_runs_from_window(
     if not parquet_path.exists():
         raise FileNotFoundError(f"Missing ping parquet: {parquet_path}")
 
-    df = pd.read_parquet(parquet_path)
-    if df.empty:
-        return []
-
     target_routes = {str(r).strip().upper().rstrip("+") for r in corridor["routes"]}
-
-    if "route_id_base" in df.columns:
-        df["_route_norm"] = normalize_route_base(df["route_id_base"])
-    elif "route_id" in df.columns:
-        df["_route_norm"] = normalize_route_base(df["route_id"])
-    elif "route" in df.columns:
-        df["_route_norm"] = normalize_route_base(df["route"])
-    else:
-        raise ValueError(f"Ping parquet missing route column. Found: {list(df.columns)}")
-
-    df = df[df["_route_norm"].isin(target_routes)].copy()
+    df = load_target_pings(parquet_path, target_routes)
     if df.empty:
         return []
 
