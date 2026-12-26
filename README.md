@@ -78,3 +78,20 @@ python3 scripts/verify_all.py
 - **East 161st St (`bx6_161st_st`):** Combined `+21.3%` masks **`+45.7%` eastbound** (center lane & underpass) vs. **`−0.3%` westbound** (mixed traffic). In 2026 YTD logs, EB still leads `6.83` vs. `4.49 mph` WB; the two-way underpass rebuild broke ground **March 24, 2026** (through 2028).
 - **Ridership units:** MTA `gxb3-akrn` counts **OMNY/MetroCard paid fare taps on one route only**, which are lower than NYC DOT's total daily corridor boardings (e.g., `130,000` Fordham Rd, `39,000` `Bx36` Tremont).
 - **Windows:** Non-seasonal/pandemic comparisons (`2019→2021`, `May 2023→Nov. 2024`, `Aug. 2017→Oct. 2018`) are explicitly labeled in both `FINDINGS_BRONX_UPGRADES.md` and the public feature story.
+
+## Reproducing on your machine
+
+```bash
+git lfs install && git clone https://github.com/andenick/bronx-bus-upgrades && cd bronx-bus-upgrades
+pip install pandas pyarrow shapely pyproj requests pillow numpy playwright
+python3 scripts/verify_all.py          # all paths resolve relative to the repo
+```
+
+- All scripts resolve paths from the repo root. Optional environment variables:
+  `BRONX_ARTIFACT_DIR` (where the public guide/explainer copies are published; defaults to `outputs/public/` and `site/posters/`),
+  `BRONX_SCRATCH_DIR` (Playwright screenshots; defaults to `outputs/ui_checks/`), and
+  `ISOLATION_REPO` (an optional unrelated repo that `verify_all.py` confirms was left untouched; skipped if absent).
+- The 35 `*.parquet` files (raw GPS pings, per-corridor trip durations, macro speeds) are stored with **Git LFS**.
+- `site/` is fully offline (local fonts, no CDNs). The two single-file HTML pages in `outputs/public/`
+  (`bronx_buses_public_guide.html`, `bronx_bus_upgrades_explorer.html`) embed all data and images but load
+  Tailwind from a CDN (`gstatic.com`), so their styling needs an internet connection.
