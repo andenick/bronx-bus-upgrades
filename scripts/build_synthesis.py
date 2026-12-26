@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pandas as pd
 
-BASE = Path("/home/antigravity/bronx-bus-upgrades")
+BASE = Path(__file__).resolve().parents[1]
 CORR_DIR = BASE / "outputs" / "corridors"
 TBL_DIR = BASE / "outputs" / "tables"
 

@@ -17,13 +17,13 @@ Follows Antigravity generative_ui constraints strictly:
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
-ROOT = Path("/home/antigravity/bronx-bus-upgrades")
+ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DIR = ROOT / "outputs" / "public"
-ARTIFACT_DIR = Path(
-    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2"
-)
+# Output dir: set BRONX_ARTIFACT_DIR to publish elsewhere (defaults to outputs/public/)
+ARTIFACT_DIR = Path(os.environ.get("BRONX_ARTIFACT_DIR") or (ROOT / "outputs" / "public"))
 OUT_HTML = ARTIFACT_DIR / "bronx_buses_public_guide.html"
 
 HTML_TEMPLATE = r"""<!DOCTYPE html>

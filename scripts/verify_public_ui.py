@@ -4,19 +4,19 @@
 from __future__ import annotations
 
 import json
+import os
 import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-ARTIFACT_DIR = Path(
-    "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2"
-)
-SCRATCH_DIR = ARTIFACT_DIR / "scratch"
+ROOT = Path(__file__).resolve().parents[1]
+ARTIFACT_DIR = Path(os.environ.get("BRONX_ARTIFACT_DIR") or (ROOT / "outputs" / "public"))
+SCRATCH_DIR = Path(os.environ.get("BRONX_SCRATCH_DIR") or (ROOT / "outputs" / "ui_checks"))
 SCRATCH_DIR.mkdir(parents=True, exist_ok=True)
 
 TARGETS = [
     ("artifact_guide", ARTIFACT_DIR / "bronx_buses_public_guide.html"),
-    ("static_site", Path("/home/antigravity/bronx-bus-upgrades/site/index.html")),
+    ("static_site", ROOT / "site" / "index.html"),
 ]
 
 

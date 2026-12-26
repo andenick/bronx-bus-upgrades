@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Canonical registry of all 13 spatial trajectory corridors (12 Bronx + B41 benchmark).
 
-Exports /home/antigravity/bronx-bus-upgrades/config/corridors.json.
+Exports <repo>/config/corridors.json.
 """
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ import json
 import math
 from pathlib import Path
 
-BASE = Path("/home/antigravity/bronx-bus-upgrades")
+BASE = Path(__file__).resolve().parents[1]
 OUT_JSON = BASE / "config" / "corridors.json"
 
 

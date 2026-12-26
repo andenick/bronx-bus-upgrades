@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import math
 import subprocess
 import sys
@@ -11,8 +12,15 @@ from pathlib import Path
 import pandas as pd
 from PIL import Image
 
-BASE = Path("/home/antigravity/bronx-bus-upgrades")
-ART = Path("/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2")
+BASE = Path(__file__).resolve().parents[1]
+# Published copies: BRONX_ARTIFACT_DIR if set, else the in-repo copies under outputs/public/ + site/posters/
+ART = Path(os.environ.get("BRONX_ARTIFACT_DIR") or (BASE / "outputs" / "public"))
+ART_POSTERS = ART / "posters" if (ART / "posters").is_dir() else BASE / "site" / "posters"
+STORY_MD = ART / "bronx_buses_for_new_yorkers.md"
+if not STORY_MD.exists():
+    STORY_MD = BASE / "outputs" / "public" / "bronx_buses_for_new_yorkers_draft.md"
+# Optional isolation check of an unrelated local repo that must stay untouched
+ISOLATION_REPO = Path(os.environ.get("ISOLATION_REPO", "/home/antigravity/andenick/stvg"))
 
 
 def fail(msg: str) -> None:
@@ -63,7 +71,7 @@ def main() -> None:
 
         # Check artifact copies
         for suffix in ("poster1.png", "poster2.png"):
-            ap = ART / "posters" / f"{slug}_{suffix}"
+            ap = ART_POSTERS / f"{slug}_{suffix}"
             if not ap.exists() or ap.stat().st_size == 0:
                 fail(f"Missing artifact poster copy: {ap}")
 
@@ -97,7 +105,6 @@ def main() -> None:
         "bronx_bus_upgrades_report.md",
         "bronx_bus_upgrades_explorer.html",
         "bronx_buses_public_guide.html",
-        "bronx_buses_for_new_yorkers.md",
     ]:
         ap = ART / af
         if not ap.exists() or ap.stat().st_size == 0:
@@ -118,7 +125,7 @@ def main() -> None:
             ep = BASE / "outputs" / "figures" / f"{exp_name}.{ext}"
             if not ep.exists() or ep.stat().st_size == 0:
                 fail(f"Missing explainer: {ep}")
-        for dest in (ART / "posters" / f"{exp_name}.png", BASE / "site" / "posters" / f"{exp_name}.png"):
+        for dest in (ART_POSTERS / f"{exp_name}.png", BASE / "site" / "posters" / f"{exp_name}.png"):
             if not dest.exists() or dest.stat().st_size == 0:
                 fail(f"Missing explainer copy: {dest}")
 
@@ -136,12 +143,13 @@ def main() -> None:
         fail(f"Expected >=29 PNGs in site/posters/, got {len(site_pngs)}")
 
     # Verify every image referenced in bronx_buses_for_new_yorkers.md exists
-    md_story = (ART / "bronx_buses_for_new_yorkers.md").read_text()
+    md_story = STORY_MD.read_text()
     img_paths = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", md_story)
     if len(img_paths) != 29:
         fail(f"Expected 29 image embeds in bronx_buses_for_new_yorkers.md, got {len(img_paths)}")
     for ip in img_paths:
-        if not Path(ip).exists():
+        ipp = Path(ip) if Path(ip).is_absolute() else (STORY_MD.parent / ip).resolve()
+        if not ipp.exists():
             fail(f"Broken image link in bronx_buses_for_new_yorkers.md: {ip}")
 
     # Check workspace public accessibility docs
@@ -180,17 +188,18 @@ def main() -> None:
     if story["stats"]["total_buildings_3d"] != n_bldg_total:
         fail(f"public total_buildings_3d {story['stats']['total_buildings_3d']} != geo total {n_bldg_total}")
 
-    # Confirm andenick/stvg untouched
-    gs = subprocess.check_output(
-        ["git", "-C", "/home/antigravity/andenick/stvg", "status", "--short"], text=True
-    ).strip()
-    if gs != "":
-        fail(f"andenick/stvg is dirty:\n{gs}")
+    # Optional: confirm an unrelated local repo (ISOLATION_REPO) was left untouched
+    iso_msg = f"skipped ({ISOLATION_REPO} not present)"
+    if (ISOLATION_REPO / ".git").exists():
+        gs = subprocess.check_output(["git", "-C", str(ISOLATION_REPO), "status", "--short"], text=True).strip()
+        if gs != "":
+            fail(f"{ISOLATION_REPO} is dirty:\n{gs}")
+        iso_msg = f"git -C {ISOLATION_REPO} status --short is empty"
 
     print("  Corridors OK: 13/13 (26 workspace PNGs 2400x3000 + 26 SVGs + 26 artifact PNGs)")
     print(f"  Public Suite OK: 3 explainers, 29/29 markdown embeds, {len(site_pngs)} PNGs in site/posters/, 2.1MB inline guide")
     print(f"  Benchmark OK: b41_flatbush +{b41['pct_faster']:.2f}% faster, {b41['marey_pre']['pct_over_threshold']:.1f}% -> {b41['marey_post']['pct_over_threshold']:.1f}% >10m")
-    print("  Isolation OK: git -C /home/antigravity/andenick/stvg status --short is empty")
+    print(f"  Isolation: {iso_msg}")
     print("ALL CHECKS PASSED")
 
 

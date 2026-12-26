@@ -23,7 +23,7 @@ import requests
 from PIL import Image
 from shapely.geometry import shape
 
-ROOT = Path("/home/antigravity/bronx-bus-upgrades")
+ROOT = Path(__file__).resolve().parents[1]
 OUT_PUBLIC = ROOT / "outputs" / "public"
 REF_DIR = ROOT / "data" / "reference"
 OUT_PUBLIC.mkdir(parents=True, exist_ok=True)

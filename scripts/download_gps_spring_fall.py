@@ -37,7 +37,7 @@ S3_BASE = "https://busobservatory-lake.s3.amazonaws.com/"
 S3_PREFIX = "feeds/nyct_mta_bus_gtfsrt/COMPACTED_nyct_mta_bus_gtfsrt_"
 S3_NS = {"s3": "http://s3.amazonaws.com/doc/2006-03-01/"}
 
-OUT_DIR = Path("/home/antigravity/bronx-bus-upgrades/data/pings")
+OUT_DIR = Path(__file__).resolve().parents[1] / "data" / "pings"
 TMP_DIR = Path("/tmp/gps_sf_")
 
 DESIRED_COLS = [

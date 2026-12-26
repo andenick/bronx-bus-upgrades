@@ -26,7 +26,7 @@ site/
 ### Option 1 — Quick local web server (recommended)
 
 ```bash
-cd /home/antigravity/bronx-bus-upgrades/site
+cd site
 python3 -m http.server 8000
 ```
 
@@ -47,7 +47,7 @@ Double-click `index.html` directly in your file manager. Because data is loaded 
 ### Cloudflare Pages
 
 ```bash
-npx wrangler pages deploy /home/antigravity/bronx-bus-upgrades/site --project-name=bronx-bus-upgrades
+npx wrangler pages deploy site --project-name=bronx-bus-upgrades
 ```
 
 Or connect the GitHub repository in the Cloudflare dashboard with:

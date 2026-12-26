@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reusable 2D/3D geospatial corridor extractor for all 13 corridors.
 
-Writes /home/antigravity/bronx-bus-upgrades/data/geo/<slug>.json for each corridor in
+Writes <repo>/data/geo/<slug>.json for each corridor in
 config/corridors.json.
 
 Sources:
@@ -36,7 +36,7 @@ from pyproj import Transformer
 from shapely.geometry import LineString, MultiPolygon, Point, Polygon
 from shapely.ops import substring
 
-BASE = Path("/home/antigravity/bronx-bus-upgrades")
+BASE = Path(__file__).resolve().parents[1]
 CONFIG_PATH = BASE / "config" / "corridors.json"
 GTFS_DIR = BASE / "data" / "gtfs"
 BUS_LANES_PATH = BASE / "data" / "reference" / "ycrg_ses3_bx_flatbush.json"

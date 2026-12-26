@@ -31,7 +31,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-ROOT = Path("/home/antigravity/bronx-bus-upgrades")
+ROOT = Path(__file__).resolve().parents[1]
 DATA_MACRO = ROOT / "data" / "macro"
 DATA_REF = ROOT / "data" / "reference"
 OUT_TABLES = ROOT / "outputs" / "tables"

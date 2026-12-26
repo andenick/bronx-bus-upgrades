@@ -28,7 +28,7 @@ import pandas as pd
 import shapely
 from shapely.geometry import LineString
 
-BASE_DIR = Path("/home/antigravity/bronx-bus-upgrades")
+BASE_DIR = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = BASE_DIR / "config" / "corridors.json"
 DEFAULT_GEO_DIR = BASE_DIR / "data" / "geo"
 DEFAULT_PINGS_DIR = BASE_DIR / "data" / "pings"

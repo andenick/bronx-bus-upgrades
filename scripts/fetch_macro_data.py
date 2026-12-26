@@ -24,7 +24,7 @@ import numpy as np
 import pandas as pd
 import requests
 
-ROOT = Path("/home/antigravity/bronx-bus-upgrades")
+ROOT = Path(__file__).resolve().parents[1]
 DATA_MACRO = ROOT / "data" / "macro"
 OUT_TABLES = ROOT / "outputs" / "tables"
 DATA_MACRO.mkdir(parents=True, exist_ok=True)

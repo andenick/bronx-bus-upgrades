@@ -19,7 +19,7 @@ from typing import Any
 
 import numpy as np
 
-BASE_DIR = Path("/home/antigravity/bronx-bus-upgrades")
+BASE_DIR = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = BASE_DIR / "config" / "corridors.json"
 DEFAULT_OUT_DIR = BASE_DIR / "outputs" / "corridors"
 FONT_DIR = BASE_DIR / "assets" / "fonts"

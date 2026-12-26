@@ -33,7 +33,7 @@ import requests
 NYC_TZ = ZoneInfo("America/New_York")
 UTC_TZ = dt.timezone.utc
 
-OUT_DIR = Path("/home/antigravity/bronx-bus-upgrades/data/pings")
+OUT_DIR = Path(__file__).resolve().parents[1] / "data" / "pings"
 TMP_DIR = Path("/tmp/gps_hist_")
 S3_BASE = "https://s3.amazonaws.com/nycbuspositions"
 

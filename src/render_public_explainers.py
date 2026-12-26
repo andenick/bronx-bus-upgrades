@@ -14,6 +14,7 @@ import base64
 import html
 import io
 import json
+import os
 import math
 import shutil
 from pathlib import Path
@@ -22,14 +23,13 @@ from typing import Any
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-BASE_DIR = Path("/home/antigravity/bronx-bus-upgrades")
+BASE_DIR = Path(__file__).resolve().parents[1]
 DATA_PATH = BASE_DIR / "outputs" / "public" / "public_story_data.json"
 FONT_DIR = BASE_DIR / "assets" / "fonts"
 FIG_DIR = BASE_DIR / "outputs" / "figures"
 PUB_DIR = BASE_DIR / "outputs" / "public"
-POSTERS_COPY_DIR = Path(
-    "/home/antigravity/.gemini/jetski/brain/v1/default/"
-    "jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters"
+POSTERS_COPY_DIR = (
+    Path(os.environ["BRONX_ARTIFACT_DIR"]) / "posters" if os.environ.get("BRONX_ARTIFACT_DIR") else BASE_DIR / "site" / "posters"
 )
 BX36_P1 = BASE_DIR / "outputs" / "corridors" / "bx36_tremont_busway" / "poster1_corridor.png"
 BX36_P2 = BASE_DIR / "outputs" / "corridors" / "bx36_tremont_busway" / "poster2_trajectories.png"

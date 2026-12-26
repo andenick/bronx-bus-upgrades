@@ -8,7 +8,7 @@ To test whether that rule holds across nearly a decade of real streets, we check
 
 Flatbush wasn't a fluke. **Across 12 Bronx street upgrades, 19 camera-enforced routes, and 27 smart-signal corridors, buses sped up sharply only when cars lost room to block them.** Red curb paint stalled at **−0.1%**. Smart traffic lights and **1.34 million camera tickets** alone didn't speed up whole routes either.
 
-![Map of Bronx Bus Upgrades](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/explainer_bronx_map.png)
+![Map of Bronx Bus Upgrades](../../site/posters/explainer_bronx_map.png)
 
 *Subways slice north–south toward Manhattan; buses carry east–west life across the Bronx. Colored lines mark 12 completed upgrades, the Brooklyn benchmark, and 4 corridors still waiting.*
 
@@ -23,7 +23,7 @@ Flatbush wasn't a fluke. **Across 12 Bronx street upgrades, 19 camera-enforced r
 3. **Center or Median Lane (`+18.0%` median, 3 Bronx busways/center lanes; `+35.0%` Flatbush):** Buses move to the middle behind concrete curbs — completely away from curb double-parkers.
 4. **Busway:** Daytime through-cars (6 a.m.–8 p.m.) are diverted while deliveries and local access stay open — like Manhattan's 14th Street, and now East Tremont Avenue.
 
-![The 4 Ways to Build a Bus Lane](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/explainer_4_street_designs.png)
+![The 4 Ways to Build a Bus Lane](../../site/posters/explainer_4_street_designs.png)
 
 *Four street cross-sections: the closer buses sit to the curb, the more delivery vans and drop-offs trap them.*
 
@@ -36,7 +36,7 @@ Every street below gets two matching pictures:
 - **Picture 1 (3D Street View):** Real New York buildings show *where* the bus lane sits on the block, paired with one big speedup number.
 - **Picture 2 (Trip-Line Chart):** Each thin line is **one real bus trip** from start (bottom) to finish (top), left to right in minutes. **Steep means fast; flat sideways wobbles mean stuck.** Chartreuse finished on time; coral-orange crossed the dashed limit.
 
-![How to Read the Visualizations in 10 Seconds](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/explainer_how_to_read.png)
+![How to Read the Visualizations in 10 Seconds](../../site/posters/explainer_how_to_read.png)
 
 *Watch for the orange tangle shrinking from BEFORE (top) to AFTER (bottom).*
 
@@ -75,11 +75,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Flatbush Avenue (`B41`, Park Slope · Downtown Brooklyn)** — Moving bus lanes off the curb near Barclays Center (Nov. 1, 2026) jumped speeds **+35.0% YoY** (`+43.9%` PM rush, `+44.4%` downtown) and crushed 10+ minute crawls from **35.9% → 4.0%** (**39.7% → 4.0%** YoY), confirming *Vital City*'s `+38%` benchmark.
 
 ````carousel
-![Flatbush Avenue B41 3D street map showing center-running bus lanes and +35% speed gain](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/b41_flatbush_poster1.png)
+![Flatbush Avenue B41 3D street map showing center-running bus lanes and +35% speed gain](../../site/posters/b41_flatbush_poster1.png)
 
 **Proof:** Center lanes cut free of deliveries lifted speeds **+35.0%** (`5.23 → 7.07 mph`).
 <!-- slide -->
-![Flatbush Avenue B41 trip-line chart showing trips over 10 minutes falling from 36% to 4%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/b41_flatbush_poster2.png)
+![Flatbush Avenue B41 trip-line chart showing trips over 10 minutes falling from 36% to 4%](../../site/posters/b41_flatbush_poster2.png)
 
 **Proof:** Orange 10+ min crawls collapsed from **1 in 3 buses to 1 in 25**.
 ````
@@ -89,11 +89,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **East 161st Street (`Bx6`, Yankee Stadium · Melrose)** — The Bronx's sharpest natural experiment. In Sept. 2017, **eastbound** got a center lane and bus-only underpass (**+45.7%**, `84%→27%` `>10m`); **westbound** stayed in car traffic (**−0.3%**, `38%→41%`). In 2026 logs, eastbound still flies at **6.83 mph** vs. **4.49 mph** westbound. A two-way underpass rebuild broke ground **March 24, 2026** (through 2028).
 
 ````carousel
-![East 161st Street Bx6 3D street map showing center bus lane and +21% combined gain](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_161st_st_poster1.png)
+![East 161st Street Bx6 3D street map showing center bus lane and +21% combined gain](../../site/posters/bx6_161st_st_poster1.png)
 
 **Proof:** Combined **+21.3%** hides **+45.7% eastbound** vs. **−0.3% westbound** on one hill.
 <!-- slide -->
-![East 161st Street Bx6 trip-line chart showing trips over 10 minutes dropping from 61% to 34%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_161st_st_poster2.png)
+![East 161st Street Bx6 trip-line chart showing trips over 10 minutes dropping from 61% to 34%](../../site/posters/bx6_161st_st_poster2.png)
 
 **Proof:** Eastbound delays plunged; westbound stays jammed until the 2028 rebuild finishes.
 ````
@@ -101,11 +101,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **East Tremont Ave Busway (`Bx36`, Tremont · West Farms)** — The Bronx's first busway (Sept. 19, 2026) diverted daytime through-cars along 0.59 miles of crowded shopping street carrying **39,000 daily `Bx36` riders**. Speeds leaped **+18.0%** (`+22.2%` westbound, `+21.9%` midday, `+20.8%` PM rush).
 
 ````carousel
-![East Tremont Avenue Bx36 3D street map showing the Bronx's first busway and +18% gain](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx36_tremont_busway_poster1.png)
+![East Tremont Avenue Bx36 3D street map showing the Bronx's first busway and +18% gain](../../site/posters/bx36_tremont_busway_poster1.png)
 
 **Proof:** Diverting cut-through cars sped up the `Bx36` **+18.0%** while keeping local deliveries open.
 <!-- slide -->
-![East Tremont Avenue Bx36 trip-line chart showing trips over 8 minutes falling from 28% to 8%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx36_tremont_busway_poster2.png)
+![East Tremont Avenue Bx36 trip-line chart showing trips over 8 minutes falling from 28% to 8%](../../site/posters/bx36_tremont_busway_poster2.png)
 
 **Proof:** Crawls over 8 minutes dropped from **1 in 4 buses to 1 in 12** (`28% → 8%`).
 ````
@@ -113,11 +113,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Edward L. Grant Highway (`Bx11 / Bx35`, Highbridge)** — A curb-protected median busway (Nov. 2020) linking the Washington Bridge to Jerome Ave jumped **+13.8%** (`6.12 → 6.96 mph`). Westbound toward the bridge, trips `>6m` plummeted from **23% to 3%**.
 
 ````carousel
-![Edward L. Grant Highway Bx11 and Bx35 3D street map showing median busway](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx11_35_el_grant_poster1.png)
+![Edward L. Grant Highway Bx11 and Bx35 3D street map showing median busway](../../site/posters/bx11_35_el_grant_poster1.png)
 
 **Proof:** A concrete median blocks double-parkers — **+16.8%** faster toward the bridge.
 <!-- slide -->
-![Edward L. Grant Highway Bx11 and Bx35 trip-line chart showing trips over 6 minutes dropping from 27% to 11%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx11_35_el_grant_poster2.png)
+![Edward L. Grant Highway Bx11 and Bx35 trip-line chart showing trips over 6 minutes dropping from 27% to 11%](../../site/posters/bx11_35_el_grant_poster2.png)
 
 **Proof:** Slow trips over 6 minutes fell from **27% to 11%** (`1 in 4 → 1 in 9`).
 ````
@@ -127,11 +127,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **University Avenue (`Bx3`, Morris Heights · Fordham)** — Completed in phases by Dec. 2023 past Bronx Community College, 1.93 miles of offset lanes and boarding islands jumped **+12.9%** and returned **18.9 hours a year** to daily commuters.
 
 ````carousel
-![University Avenue Bx3 3D street map showing offset lanes and boarding islands](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx3_university_ave_poster1.png)
+![University Avenue Bx3 3D street map showing offset lanes and boarding islands](../../site/posters/bx3_university_ave_poster1.png)
 
 **Proof:** Stepping one lane inward preserved parking and still saved **2.3 minutes a ride**.
 <!-- slide -->
-![University Avenue Bx3 trip-line chart showing trips over 20 minutes dropping from 42% to 20%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx3_university_ave_poster2.png)
+![University Avenue Bx3 trip-line chart showing trips over 20 minutes dropping from 42% to 20%](../../site/posters/bx3_university_ave_poster2.png)
 
 **Proof:** Trips over 20 minutes were cut in half (**42% → 20%**).
 ````
@@ -139,11 +139,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Webster Avenue (`Bx41`, Claremont · Tremont)** — Filling a missing 1.28-mile gap beside Metro-North tracks (Sept. 2019) lifted speeds **+10.0%** (`+13.2%` southbound) and shrank worst 1-in-100 jams from **24.0 to 15.4 minutes**.
 
 ````carousel
-![Webster Avenue Bx41 3D street map showing offset gap-fill bus lanes](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx41_webster_south_poster1.png)
+![Webster Avenue Bx41 3D street map showing offset gap-fill bus lanes](../../site/posters/bx41_webster_south_poster1.png)
 
 **Proof:** Linking two disconnected stretches delivered steady **+10.0%** all-day gains.
 <!-- slide -->
-![Webster Avenue Bx41 trip-line chart showing trips over 12 minutes falling from 20% to 11%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx41_webster_south_poster2.png)
+![Webster Avenue Bx41 trip-line chart showing trips over 12 minutes falling from 20% to 11%](../../site/posters/bx41_webster_south_poster2.png)
 
 **Proof:** Slow 12+ minute trips dropped from **1 in 5 to 1 in 9** (`20% → 11%`).
 ````
@@ -151,11 +151,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **East 149th Street (`Bx19`, The Hub · Longwood)** — Before Aug. 2020 offset lanes, buses crawled through the South Bronx's busiest crossroads at **3.85 mph** — walking pace. They climbed to **4.23 mph (+9.7%)**, saving **2 minutes a ride** (`+12.9%` AM rush), though turning cars keep speeds low.
 
 ````carousel
-![East 149th Street Bx19 3D street map showing offset bus lanes through The Hub](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx19_149th_st_poster1.png)
+![East 149th Street Bx19 3D street map showing offset bus lanes through The Hub](../../site/posters/bx19_149th_st_poster1.png)
 
 **Proof:** Offset lanes broke the walking-speed floor (**+9.7%**) despite heavy shopping traffic.
 <!-- slide -->
-![East 149th Street Bx19 trip-line chart showing trips over 22 minutes dropping from 54% to 32%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx19_149th_st_poster2.png)
+![East 149th Street Bx19 trip-line chart showing trips over 22 minutes dropping from 54% to 32%](../../site/posters/bx19_149th_st_poster2.png)
 
 **Proof:** Crawls over 22 minutes fell from **more than half (54%) to under a third (32%)**.
 ````
@@ -163,11 +163,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Fordham Road (`Bx12`, University Heights · Belmont) — *Early Read*** — Carrying **130,000 daily riders** past Fordham University and Arthur Avenue, offset lanes opened **Dec. 11, 2026** — just **8 weekdays** before this snapshot (`Dec. 14–23`). All-day speed is up **+2.8%** (`5.74 → 5.90 mph`), while **morning rush (7–10 a.m.) is already +8.2%** (`55% → 37%` stuck `>15m`). Note: our Dec. 2025 baseline had one brief `2h16m` upstream feed gap on **Dec. 22, 2025**; we will re-measure in spring 2027.
 
 ````carousel
-![Fordham Road Bx12 3D street map showing brand-new December 2026 offset lanes](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_fordham_offset_poster1.png)
+![Fordham Road Bx12 3D street map showing brand-new December 2026 offset lanes](../../site/posters/bx12_fordham_offset_poster1.png)
 
 **Proof:** Eight weekdays in, drivers are still adjusting — early **+8.2%** morning gains lead the way.
 <!-- slide -->
-![Fordham Road Bx12 trip-line chart comparing spring 2026 against first 8 weekdays of December 2026](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_fordham_offset_poster2.png)
+![Fordham Road Bx12 trip-line chart comparing spring 2026 against first 8 weekdays of December 2026](../../site/posters/bx12_fordham_offset_poster2.png)
 
 **Proof:** Holiday crowds hold all-day `>15m` near **62%**, hiding sharp early morning relief.
 ````
@@ -177,11 +177,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Washington Bridge EB (`Bx3/11/35/36`)** — No storefronts sit on this Harlem River bridge (**68,000 daily riders**), so Sept. 2024's curb lane helps during evening ramp backups (**+8.3%**, `34%→26%` `>6m`) while leaving all-day speed near flat (**+2.7%**).
 
 ````carousel
-![Washington Bridge eastbound 3D street map showing curbside bridge lane](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/washington_bridge_poster1.png)
+![Washington Bridge eastbound 3D street map showing curbside bridge lane](../../site/posters/washington_bridge_poster1.png)
 
 **Proof:** Useful at evening rush (**+8.3%**), modest all day (**+2.7%**).
 <!-- slide -->
-![Washington Bridge eastbound trip-line chart showing trips over 6 minutes at 12% before and 10% after](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/washington_bridge_poster2.png)
+![Washington Bridge eastbound trip-line chart showing trips over 6 minutes at 12% before and 10% after](../../site/posters/washington_bridge_poster2.png)
 
 **Proof:** Off-peak crossings already moved swiftly, keeping `>6m` trips flat (**11.5% → 10.2%**).
 ````
@@ -189,11 +189,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Story Avenue (`Bx5`, Soundview)** — Dec. 2021 curbside paint shares asphalt with parking and right turns. Typical speeds barely moved (**+1.3%**), though rare 1-in-100 jams trimmed from **19.5 to 15.3 minutes**.
 
 ````carousel
-![Story Avenue Bx5 3D street map showing curbside painted bus lanes](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx5_story_ave_poster1.png)
+![Story Avenue Bx5 3D street map showing curbside painted bus lanes](../../site/posters/bx5_story_ave_poster1.png)
 
 **Proof:** Shared curb paint yielded just **+1.3%** on typical trips.
 <!-- slide -->
-![Story Avenue Bx5 trip-line chart showing trips over 10 minutes at 59% before and 64% after](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx5_story_ave_poster2.png)
+![Story Avenue Bx5 trip-line chart showing trips over 10 minutes at 59% before and 64% after](../../site/posters/bx5_story_ave_poster2.png)
 
 **Proof:** Most rides still hover near 10 minutes (**59% → 64%** over the dashed line).
 ````
@@ -201,11 +201,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Pelham Parkway (`Bx12`, Morris Park)** — Wide tree-lined service roads east of the Bronx Zoo already ran **11.47 mph** before Dec. 2023 curb paint. Speed change: **−0.1%** (`11.47 → 11.46 mph`).
 
 ````carousel
-![Pelham Parkway Bx12 3D street map showing curbside lanes on wide parkway](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_pelham_pkwy_poster1.png)
+![Pelham Parkway Bx12 3D street map showing curbside lanes on wide parkway](../../site/posters/bx12_pelham_pkwy_poster1.png)
 
 **Proof:** Paint couldn't outrun red lights on an already brisk parkway (**−0.1%**).
 <!-- slide -->
-![Pelham Parkway Bx12 trip-line chart showing trips over 10 minutes flat at 15%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_pelham_pkwy_poster2.png)
+![Pelham Parkway Bx12 trip-line chart showing trips over 10 minutes flat at 15%](../../site/posters/bx12_pelham_pkwy_poster2.png)
 
 **Proof:** Mirror-image curves: **1 in 7** buses over 10 minutes both years.
 ````
@@ -213,11 +213,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **East Gun Hill Road (`Bx28 / Bx38`, Norwood · Baychester)** — Oct. 2023's 2.08-mile mix of short center, offset, and curb patches breaks at busy junctions near Montefiore Hospital and the Bronx River Parkway: **−0.1%** all-day (PM `+4.6%`, AM `−5.9%`).
 
 ````carousel
-![East Gun Hill Road Bx28 and Bx38 3D street map showing mixed bus-lane patchwork](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx28_38_gun_hill_poster1.png)
+![East Gun Hill Road Bx28 and Bx38 3D street map showing mixed bus-lane patchwork](../../site/posters/bx28_38_gun_hill_poster1.png)
 
 **Proof:** Gaps between protected blocks erased the gains (**−0.1%**).
 <!-- slide -->
-![East Gun Hill Road Bx28 and Bx38 trip-line chart showing trips over 25 minutes flat at 18%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx28_38_gun_hill_poster2.png)
+![East Gun Hill Road Bx28 and Bx38 trip-line chart showing trips over 25 minutes flat at 18%](../../site/posters/bx28_38_gun_hill_poster2.png)
 
 **Proof:** Unchanged distribution (**18.0% → 18.3%** past 25 minutes).
 ````
@@ -225,11 +225,11 @@ Here is every corridor in human units: **minutes saved per ride**, **hours back 
 **Hunts Point Avenue (`Bx6`, Hunts Point)** — Near New York's massive food market, a **300-foot (`0.06-mile`) curb strip** painted Nov. 2025 met Bruckner Boulevard tractor-trailer queues. Westbound dropped **−21.7%**, dragging speeds down **−10.9%** (`3.78 → 3.37 mph`) — slower than walking.
 
 ````carousel
-![Hunts Point Avenue Bx6 3D street map showing tiny 300-foot curbside patch](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_hunts_point_poster1.png)
+![Hunts Point Avenue Bx6 3D street map showing tiny 300-foot curbside patch](../../site/posters/bx6_hunts_point_poster1.png)
 
 **Proof:** One block of paint cannot beat highway spillover (**−10.9%**).
 <!-- slide -->
-![Hunts Point Avenue Bx6 trip-line chart showing trips over 5 minutes rising from 27% to 34%](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_hunts_point_poster2.png)
+![Hunts Point Avenue Bx6 trip-line chart showing trips over 5 minutes rising from 27% to 34%](../../site/posters/bx6_hunts_point_poster2.png)
 
 **Proof:** Slow 5+ minute crawls *grew* from **1 in 4 to 1 in 3 buses**.
 ````

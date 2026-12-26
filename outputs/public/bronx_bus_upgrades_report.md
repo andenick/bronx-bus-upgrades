@@ -48,99 +48,99 @@
 
 ### Validation Benchmark — Flatbush Ave (`B41`, Brooklyn)
 ````carousel
-![Flatbush Ave B41 — Poster 1 Isometric Corridor](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/b41_flatbush_poster1.png)
+![Flatbush Ave B41 — Poster 1 Isometric Corridor](../../site/posters/b41_flatbush_poster1.png)
 <!-- slide -->
-![Flatbush Ave B41 — Poster 2 Marey Trajectories](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/b41_flatbush_poster2.png)
+![Flatbush Ave B41 — Poster 2 Marey Trajectories](../../site/posters/b41_flatbush_poster2.png)
 ````
 
 ### Tier A — Busways & Center/Median Exclusive Corridors
 
 #### East 161st Street (`Bx6` / `Bx6-SBS`, Sept. 2017 — `+21.3%` combined, `+45.7%` EB vs `-0.3%` WB)
 ````carousel
-![East 161st St Bx6 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_161st_st_poster1.png)
+![East 161st St Bx6 — Poster 1](../../site/posters/bx6_161st_st_poster1.png)
 <!-- slide -->
-![East 161st St Bx6 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_161st_st_poster2.png)
+![East 161st St Bx6 — Poster 2](../../site/posters/bx6_161st_st_poster2.png)
 ````
 
 #### East Tremont Avenue Busway (`Bx36`, Sept. 19, 2026 — `+18.0%`, `28% → 8%` over 8 min)
 ````carousel
-![Tremont Ave Busway Bx36 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx36_tremont_busway_poster1.png)
+![Tremont Ave Busway Bx36 — Poster 1](../../site/posters/bx36_tremont_busway_poster1.png)
 <!-- slide -->
-![Tremont Ave Busway Bx36 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx36_tremont_busway_poster2.png)
+![Tremont Ave Busway Bx36 — Poster 2](../../site/posters/bx36_tremont_busway_poster2.png)
 ````
 
 #### Edward L. Grant Highway Median Busway (`Bx11`/`Bx35`, Nov. 2020 — `+13.8%`, `27% → 11%` over 6 min)
 ````carousel
-![Edward L. Grant Hwy Bx11/35 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx11_35_el_grant_poster1.png)
+![Edward L. Grant Hwy Bx11/35 — Poster 1](../../site/posters/bx11_35_el_grant_poster1.png)
 <!-- slide -->
-![Edward L. Grant Hwy Bx11/35 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx11_35_el_grant_poster2.png)
+![Edward L. Grant Hwy Bx11/35 — Poster 2](../../site/posters/bx11_35_el_grant_poster2.png)
 ````
 
 ### Tier A — Offset Bus Lanes
 
 #### University Avenue (`Bx3`, Phases 2020–Dec. 2023 — `+12.9%`, `42% → 20%` over 20 min)
 ````carousel
-![University Ave Bx3 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx3_university_ave_poster1.png)
+![University Ave Bx3 — Poster 1](../../site/posters/bx3_university_ave_poster1.png)
 <!-- slide -->
-![University Ave Bx3 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx3_university_ave_poster2.png)
+![University Ave Bx3 — Poster 2](../../site/posters/bx3_university_ave_poster2.png)
 ````
 
 #### Webster Avenue Gap Fill (`Bx41` / `Bx41-SBS`, Sept. 2019 — `+10.0%`, `20% → 11%` over 12 min)
 ````carousel
-![Webster Ave Bx41 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx41_webster_south_poster1.png)
+![Webster Ave Bx41 — Poster 1](../../site/posters/bx41_webster_south_poster1.png)
 <!-- slide -->
-![Webster Ave Bx41 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx41_webster_south_poster2.png)
+![Webster Ave Bx41 — Poster 2](../../site/posters/bx41_webster_south_poster2.png)
 ````
 
 #### East 149th Street (`Bx19`, Aug. 2020 — `+9.6%`, `54% → 32%` over 22 min)
 ````carousel
-![East 149th St Bx19 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx19_149th_st_poster1.png)
+![East 149th St Bx19 — Poster 1](../../site/posters/bx19_149th_st_poster1.png)
 <!-- slide -->
-![East 149th St Bx19 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx19_149th_st_poster2.png)
+![East 149th St Bx19 — Poster 2](../../site/posters/bx19_149th_st_poster2.png)
 ````
 
 #### Fordham Road (`Bx12` / `Bx12-SBS`, Dec. 11, 2026 — early 8-weekday read `+2.8%`, AM `+8.2%`)
 ````carousel
-![Fordham Rd Bx12 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_fordham_offset_poster1.png)
+![Fordham Rd Bx12 — Poster 1](../../site/posters/bx12_fordham_offset_poster1.png)
 <!-- slide -->
-![Fordham Rd Bx12 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_fordham_offset_poster2.png)
+![Fordham Rd Bx12 — Poster 2](../../site/posters/bx12_fordham_offset_poster2.png)
 ````
 
 ### Tier A — Mixed & Curbside Painted Lanes
 
 #### Washington Bridge (`Bx3/11/35/36`, EB, Dec. 2023–Sept. 2024 — `+2.7%`, PM `+8.3%`)
 ````carousel
-![Washington Bridge — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/washington_bridge_poster1.png)
+![Washington Bridge — Poster 1](../../site/posters/washington_bridge_poster1.png)
 <!-- slide -->
-![Washington Bridge — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/washington_bridge_poster2.png)
+![Washington Bridge — Poster 2](../../site/posters/washington_bridge_poster2.png)
 ````
 
 #### Story Avenue (`Bx5`, Dec. 2021 — `+1.3%`)
 ````carousel
-![Story Ave Bx5 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx5_story_ave_poster1.png)
+![Story Ave Bx5 — Poster 1](../../site/posters/bx5_story_ave_poster1.png)
 <!-- slide -->
-![Story Ave Bx5 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx5_story_ave_poster2.png)
+![Story Ave Bx5 — Poster 2](../../site/posters/bx5_story_ave_poster2.png)
 ````
 
 #### Pelham Parkway (`Bx12` / `Bx12-SBS`, Dec. 2023 — `-0.1%`)
 ````carousel
-![Pelham Pkwy Bx12 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_pelham_pkwy_poster1.png)
+![Pelham Pkwy Bx12 — Poster 1](../../site/posters/bx12_pelham_pkwy_poster1.png)
 <!-- slide -->
-![Pelham Pkwy Bx12 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx12_pelham_pkwy_poster2.png)
+![Pelham Pkwy Bx12 — Poster 2](../../site/posters/bx12_pelham_pkwy_poster2.png)
 ````
 
 #### East Gun Hill Road (`Bx28`/`Bx38`, Oct. 2023 — `-0.1%`, PM `+4.6%`)
 ````carousel
-![East Gun Hill Rd Bx28/38 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx28_38_gun_hill_poster1.png)
+![East Gun Hill Rd Bx28/38 — Poster 1](../../site/posters/bx28_38_gun_hill_poster1.png)
 <!-- slide -->
-![East Gun Hill Rd Bx28/38 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx28_38_gun_hill_poster2.png)
+![East Gun Hill Rd Bx28/38 — Poster 2](../../site/posters/bx28_38_gun_hill_poster2.png)
 ````
 
 #### Hunts Point Avenue (`Bx6` / `Bx6-SBS`, Nov. 2025 — `-10.9%`)
 ````carousel
-![Hunts Point Ave Bx6 — Poster 1](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_hunts_point_poster1.png)
+![Hunts Point Ave Bx6 — Poster 1](../../site/posters/bx6_hunts_point_poster1.png)
 <!-- slide -->
-![Hunts Point Ave Bx6 — Poster 2](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/51c7cdfe-c81e-4c75-824e-fe0aa2d77bd2/posters/bx6_hunts_point_poster2.png)
+![Hunts Point Ave Bx6 — Poster 2](../../site/posters/bx6_hunts_point_poster2.png)
 ````
 
 ---
@@ -170,4 +170,4 @@ Across **47 consecutive months** (`2023-01..2026-11`) of NY State Open Data MTA 
 - **Fordham Road Early Read:** Opened Dec. 11, 2026 (`8` non-holiday weekdays `Dec. 14–23, 2026`); baseline `2025-12-22` had a 2h16m source-side Bus Observatory PM outage (`15:21–17:37 EST`); boundary entry extrapolation was `19.4%` due to proximity to route ends. Re-measure in spring 2027.
 - **Historical & Non-Seasonal Windows:** `bx11_35_el_grant` and `bx19_149th_st` (`Oct. 2019 vs Oct. 2021`, pandemic era); `bx3_university_ave` (`Oct. 2019 vs Nov. 2024`); `washington_bridge`, `bx28_38_gun_hill`, `bx12_pelham_pkwy` (`May 2023 vs Nov. 2024`); `bx6_161st_st` (`Aug. 2017 vs Oct. 2018`).
 - **Ridership Source Note:** MTA Bus Hourly Ridership (`gxb3-akrn`) reports **OMNY/MetroCard fare-validated entries only** (excludes unpaid boardings and overlapping routes), whereas NYC DOT corridor rider counts reflect total daily boardings across routes.
-- **Full Workspace:** `/home/antigravity/bronx-bus-upgrades/` (`HYPERPLAN.md`, `FINDINGS_BRONX_UPGRADES.md`, `outputs/tables/*.csv`, `outputs/corridors/<slug>/*.{png,svg,json,parquet}`).
+- **Full Workspace:** this repository (`HYPERPLAN.md`, `FINDINGS_BRONX_UPGRADES.md`, `outputs/tables/*.csv`, `outputs/corridors/<slug>/*.{png,svg,json,parquet}`).
